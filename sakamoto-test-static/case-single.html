@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>精密ダンパー製作で生産効率向上 — 導入事例 — 坂本テスト</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Roboto:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="news-single.css" />
+    <link rel="stylesheet" href="case-single.css" />
+  </head>
+  <body class="page-case-single">
+    <header class="site-header">
+      <div class="container container--header">
+        <a class="logo" href="index.html" aria-label="ホーム">
+          <img
+            class="logo__img logo__img--desktop"
+            src="img/logo-wide-desktop.png"
+            alt=""
+            width="70"
+            height="36"
+          />
+          <img
+            class="logo__img logo__img--mobile"
+            src="img/logo-wide-mobile.png"
+            alt=""
+            width="70"
+            height="36"
+          />
+        </a>
+        <nav class="nav nav--desktop" aria-label="メイン">
+          <a class="nav__link" href="index.html">ホーム</a>
+          <a class="nav__link" href="products.html">サービス</a>
+          <a class="nav__link" href="works.html">実績</a>
+          <button type="button" class="nav__link nav__link--dropdown">
+            企業情報
+            <img class="nav__chevron" src="img/chevron-down.png" alt="" width="24" height="24" />
+          </button>
+        </nav>
+        <div class="header__actions header__actions--desktop">
+          <a class="btn btn--primary" href="contact.html">問い合わせ</a>
+        </div>
+        <div class="header__mobile">
+          <a class="btn btn--primary btn--compact" href="contact.html">問い合わせ</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span class="visually-hidden">メニューを開く</span>
+            <span class="menu-toggle__icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+      <div
+        id="mobile-drawer"
+        class="mobile-drawer"
+        hidden
+        role="dialog"
+        aria-modal="true"
+        aria-label="サイトメニュー"
+      >
+        <nav class="mobile-drawer__nav" aria-label="モバイルメニュー">
+          <a class="mobile-drawer__link" href="index.html">ホーム</a>
+          <a class="mobile-drawer__link" href="products.html">サービス</a>
+          <a class="mobile-drawer__link" href="strengths.html">選ばれる理由</a>
+          <a class="mobile-drawer__link" href="works.html">実績</a>
+          <a class="mobile-drawer__link" href="recruitment.html">採用</a>
+          <a class="mobile-drawer__link" href="news.html">お知らせ</a>
+          <a class="mobile-drawer__link" href="cases.html">導入事例</a>
+          <a class="mobile-drawer__link" href="about.html">会社紹介</a>
+          <a class="mobile-drawer__link" href="contact.html">お問い合わせ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="news-main" id="main-content">
+      <article>
+        <header class="section post-single-hero">
+          <div class="container">
+            <div class="post-single-hero__header">
+              <div class="post-single-hero__top">
+                <nav class="post-single-hero__breadcrumbs" aria-label="パンくず">
+                  <a href="cases.html">導入事例</a>
+                  <img
+                    class="post-single-hero__chev"
+                    src="img/chevron-right.png"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <span aria-current="page">製造</span>
+                </nav>
+                <h1 class="post-single-hero__title">精密ダンパー製作で生産効率向上</h1>
+              </div>
+              <div class="post-single-hero__meta-row">
+                <div class="post-single-hero__author">
+                  <div class="post-single-hero__avatar">
+                    <img src="img/avatar.png" alt="" width="56" height="56" />
+                  </div>
+                  <div class="post-single-hero__author-text">
+                    <p class="post-single-hero__author-name">坂本工業</p>
+                    <p class="post-single-hero__time">
+                      <time datetime="2024-06-12">2024年6月12日</time>
+                      <span class="post-single-hero__time-sep" aria-hidden="true">•</span>
+                      <span>8分で読める</span>
+                    </p>
+                  </div>
+                </div>
+                <div class="post-single-hero__share" role="group" aria-label="シェア">
+                  <a class="post-share-btn" href="#" aria-label="Xでシェア">
+                    <img src="img/social-x.png" alt="" width="24" height="24" />
+                  </a>
+                  <a class="post-share-btn" href="#" aria-label="Facebookでシェア">
+                    <img src="img/social-facebook.png" alt="" width="24" height="24" />
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="post-single-hero__media">
+              <img src="img/section-card-image-1.png" alt="" />
+            </div>
+          </div>
+        </header>
+
+        <section class="section post-gallery" aria-labelledby="case-gallery-title">
+          <div class="container">
+            <div class="post-gallery__head">
+              <h2 id="case-gallery-title" class="heading heading--2">製品ギャラリー</h2>
+              <p class="text text--medium">精密ダンパーの製作工程と完成品</p>
+            </div>
+            <div class="post-gallery__track" tabindex="0" role="region" aria-label="製品ギャラリー">
+              <div class="post-gallery__slide">
+                <img src="img/section-card-image-1.png" alt="" />
+              </div>
+              <div class="post-gallery__slide">
+                <img src="img/section-card-image-2.png" alt="" />
+              </div>
+              <div class="post-gallery__slide">
+                <img src="img/section-card-image-3.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section case-intro" aria-labelledby="case-intro-title">
+          <div class="container case-intro__grid">
+            <div class="case-intro__sidebar">
+              <h2 id="case-intro-title" class="visually-hidden">課題と進行の概要</h2>
+              <div class="case-intro__lead-box">
+                <p class="case-intro__lead">
+                  生産ラインの振動により加工精度がばらつき、歩留まりが低下していました。既製品ではスペースと荷重条件を満たせず、オーダーメイドでの精密ダンパー製作が必要でした。
+                </p>
+              </div>
+              <ol class="case-timeline" aria-label="プロジェクトの流れ">
+                <li class="case-timeline__item">
+                  <p class="case-timeline__label">提案</p>
+                  <p class="case-timeline__text">現地計測に基づき、減衰特性と取付レイアウトのたたき台を提示。</p>
+                </li>
+                <li class="case-timeline__item">
+                  <p class="case-timeline__label">提案内容</p>
+                  <p class="case-timeline__text">流体ダンパーとばね要素を組み合わせたハイブリッド構成を提案。</p>
+                </li>
+                <li class="case-timeline__item">
+                  <p class="case-timeline__label">製作内容</p>
+                  <p class="case-timeline__text">材質選定から熱処理、表面処理まで一貫して社内で対応。</p>
+                </li>
+                <li class="case-timeline__item">
+                  <p class="case-timeline__label">結果</p>
+                  <p class="case-timeline__text">共振点を回避し、タクトタイム短縮と不良率削減を実現。</p>
+                </li>
+              </ol>
+            </div>
+            <div class="case-intro__main post-prose">
+              <h2 class="post-prose__intro-title">背景</h2>
+              <p class="post-prose__p">
+                当該ラインでは高速搬送と精密位置決めが同時に求められ、微小な共振が累積してツール寿命と歩留まりに影響していました。設備更新だけではコスト面の制約があり、既存フレーム内での対策が必須でした。
+              </p>
+              <p class="post-prose__p">
+                初回ヒアリングでは、稼働スケジュールと安全規格、メンテナンス窓口まで含めた運用条件を整理。試作フェーズでは加速度センサによる簡易計測を行い、問題周波数帯を特定しました。
+              </p>
+              <h3 class="post-prose__section-title">検討のポイント</h3>
+              <p class="post-prose__p">
+                スペース制約下での取付自由度、温度変化に対する特性の安定性、交換部品の共通化——これらを同時に満たす必要がありました。
+              </p>
+              <figure class="post-prose__figure">
+                <div class="post-prose__figure-img">
+                  <img src="img/section-card-image-2.png" alt="" />
+                </div>
+                <figcaption class="post-prose__caption">
+                  <span class="post-prose__caption-bar" aria-hidden="true"></span>
+                  <p>試作段階での応答波形。ピークが抑制されていることを確認。</p>
+                </figcaption>
+              </figure>
+              <p class="post-prose__lead">
+                量産移行にあたっては、再現性の担保とトレーサビリティの確保を最優先に設計レビューを実施しました。
+              </p>
+              <h4 class="post-prose__section-title">スケジュール</h4>
+              <p class="post-prose__p">
+                要件定義から納入までを四半期内に収め、現場立会いの試運転を経て本番投入。以降も定期点検でデータを蓄積し、予防保全に活用しています。
+              </p>
+              <div class="post-prose__blockquote-wrap">
+                <blockquote cite="#">
+                  <p>
+                    振動対策は単発の部品供給ではなく、ライン全体のバランスが重要。継続的な改善のパートナーとして支援してほしい。
+                  </p>
+                </blockquote>
+              </div>
+              <h5 class="post-prose__section-title">おわりに</h5>
+              <p class="post-prose__p">
+                本件は精密加工と制御の両面からアプローチした事例です。類似の課題をお持ちの場合も、まずは現状把握からご一緒できます。
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section case-challenge" aria-labelledby="case-challenge-title">
+          <div class="container">
+            <div class="case-challenge__inner">
+              <p class="case-challenge__label">課題</p>
+              <h2 id="case-challenge-title" class="case-challenge__title">
+                生産ラインの振動制御ができず、部品の不良率が増加していました。
+              </h2>
+              <p class="case-challenge__text">
+                共振による位置ずれとノイズ増加が、歩留まりと設備停止時間の両方を悪化させていました。オフシェルフ製品では取付位置と減衰特性の両立が困難でした。
+              </p>
+              <div class="case-challenge__actions">
+                <a class="btn btn--outline" href="contact.html">相談</a>
+                <a class="btn btn--text btn--lg" href="products.html">
+                  詳細
+                  <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="case-split" role="region" aria-label="坂本工業の対応プロセス">
+          <div class="case-split__row">
+            <div class="case-split__text">
+              <p class="case-split__eyebrow">提案</p>
+              <h2 class="case-split__title">坂本工業の対応方法</h2>
+              <p class="case-split__body">
+                現地計測とシミュレーションを組み合わせ、問題の周波数帯とモード形状を特定。フレーム剛性とダンパー配置のバランスを最適化する方針を立てました。
+              </p>
+              <div class="case-split__actions">
+                <a class="btn btn--outline" href="contact.html">相談</a>
+                <a class="btn btn--text btn--lg" href="products.html">
+                  詳細
+                  <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+                </a>
+              </div>
+            </div>
+            <div class="case-split__media">
+              <img src="img/section-card-image-1.png" alt="" />
+            </div>
+          </div>
+          <div class="case-split__row case-split__row--reverse">
+            <div class="case-split__text">
+              <p class="case-split__eyebrow">Step 02</p>
+              <h2 class="case-split__title">提案と要件のすり合わせ</h2>
+              <p class="case-split__body">
+                荷重レンジ・ストローク・環境温度を踏まえた仕様書を共同で作成。試作サイクルを短縮するため、代表条件での性能評価を先行実施しました。
+              </p>
+            </div>
+            <div class="case-split__media">
+              <img src="img/section-card-image-2.png" alt="" />
+            </div>
+          </div>
+          <div class="case-split__row">
+            <div class="case-split__text">
+              <p class="case-split__eyebrow">Step 03</p>
+              <h2 class="case-split__title">要件ヒアリング・カスタム設計</h2>
+              <p class="case-split__body">
+                CAD上で干渉チェックと応力解析を繰り返し、量産時のばらつきも見込んだ公差設計を行いました。図面には検査基準と交換手順を明記しています。
+              </p>
+            </div>
+            <div class="case-split__media">
+              <img src="img/section-card-image-3.png" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <section class="section case-feature" aria-labelledby="case-feature-title">
+          <div class="container">
+            <h2 id="case-feature-title" class="visually-hidden">製作・加工・処理・工夫</h2>
+            <div class="case-feature__row">
+              <div class="case-feature__img">
+                <img src="img/section-card-image-1.png" alt="" />
+              </div>
+              <div class="case-feature__content">
+                <h3 class="case-feature__title">製作</h3>
+                <p class="case-feature__p">
+                  本体シェルは高剛性アルミ合金を採用し、薄肉でも潰れにくいリブ構造に。量産金型を意識した分割線の配置で、コストと強度の両立を図りました。
+                </p>
+              </div>
+            </div>
+            <div class="case-feature__row case-feature__row--reverse">
+              <div class="case-feature__img">
+                <img src="img/section-card-image-2.png" alt="" />
+              </div>
+              <div class="case-feature__content">
+                <h3 class="case-feature__title">加工</h3>
+                <p class="case-feature__p">
+                  5軸加工センタで一次完結し、段取り替えによる精度ロスを抑制。治具レス化できるよう基準面の設計を統一しました。
+                </p>
+              </div>
+            </div>
+            <div class="case-feature__row">
+              <div class="case-feature__img">
+                <img src="img/section-card-image-3.png" alt="" />
+              </div>
+              <div class="case-feature__content">
+                <h3 class="case-feature__title">処理</h3>
+                <p class="case-feature__p">
+                  表面処理は耐摩耗と低摩擦を両立する膜厚管理。塩害環境を想定した加速試験の結果を納品資料に添付しています。
+                </p>
+              </div>
+            </div>
+            <div class="case-feature__row case-feature__row--reverse">
+              <div class="case-feature__img">
+                <img src="img/section-card-image-1.png" alt="" />
+              </div>
+              <div class="case-feature__content">
+                <h3 class="case-feature__title">工夫</h3>
+                <p class="case-feature__p">
+                  現場交換を想定し、トルク管理しやすい締結位置とラベル表示を標準化。予備機用の軽量スペーサも同梱しました。
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section case-feature case-feature--results" aria-labelledby="case-results-title">
+          <div class="container">
+            <h2 id="case-results-title" class="case-feature__block-title heading heading--2">
+              結果・効果・評価・継続
+            </h2>
+            <div class="case-feature__row">
+              <div class="case-feature__img">
+                <img src="img/section-card-image-2.png" alt="" />
+              </div>
+              <div class="case-feature__content">
+                <h3 class="case-feature__title">結果</h3>
+                <p class="case-feature__p">
+                  問題周波数帯のピークを目標値以下に抑制。位置決め精度が仕様内に収まり、再加工が不要になりました。
+                </p>
+              </div>
+            </div>
+            <div class="case-feature__row case-feature__row--reverse">
+              <div class="case-feature__img">
+                <img src="img/section-card-image-3.png" alt="" />
+              </div>
+              <div class="case-feature__content">
+                <h3 class="case-feature__title">効果</h3>
+                <p class="case-feature__p">
+                  タクトタイム短縮とツール寿命延伸により、ラインあたりの運用コストが削減。停止時間のばらつきも小さくなりました。
+                </p>
+              </div>
+            </div>
+            <div class="case-feature__row">
+              <div class="case-feature__img">
+                <img src="img/section-card-image-1.png" alt="" />
+              </div>
+              <div class="case-feature__content">
+                <h3 class="case-feature__title">評価</h3>
+                <p class="case-feature__p">
+                  顧客側の品質監査でトレーサビリティと再現性が高く評価され、他ラインへの横展開が決定しました。
+                </p>
+              </div>
+            </div>
+            <div class="case-feature__row case-feature__row--reverse">
+              <div class="case-feature__img">
+                <img src="img/section-card-image-2.png" alt="" />
+              </div>
+              <div class="case-feature__content">
+                <h3 class="case-feature__title">継続</h3>
+                <p class="case-feature__p">
+                  年次点検でデータを蓄積し、予兆検知に活用。改修時のベースラインとしても利用できるよう記録を整備しています。
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section case-product-spotlight" aria-labelledby="case-product-spotlight-title">
+          <div class="container">
+            <div class="case-product-spotlight__icon" aria-hidden="true">
+              <img src="img/products-i-precision.png" alt="" width="80" height="80" />
+            </div>
+            <div class="case-product-spotlight__head">
+              <h2 id="case-product-spotlight-title" class="heading heading--2">この案件で使用した製品</h2>
+              <p class="text text--medium">
+                高精度位置決めを支える精密ダンパーシリーズ。カスタムストロークとポート位置にも対応可能です。
+              </p>
+              <div class="actions actions--center">
+                <a class="btn btn--primary btn--lg" href="products.html">製品ページへ</a>
+                <a class="btn btn--text btn--lg" href="contact.html">
+                  問い合わせ
+                  <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+                </a>
+              </div>
+            </div>
+            <div class="case-product-spotlight__media">
+              <img src="img/section-card-image-3.png" alt="" />
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--cta case-single-cta">
+          <div class="container cta">
+            <div class="cta__content">
+              <h2 class="heading heading--2">同様の案件も対応可能</h2>
+              <p class="text text--medium">
+                振動・精度・スペースの制約が重なる案件ほど、設計から製造まで一貫した支援が効果を発揮します。お気軽にご相談ください。
+              </p>
+              <div class="actions actions--center">
+                <a class="btn btn--primary btn--lg" href="contact.html">相談する</a>
+                <a class="btn btn--outline btn--lg" href="cases.html">事例一覧</a>
+              </div>
+            </div>
+            <div class="cta__logos" aria-label="取引先ロゴ">
+              <div class="cta__logo-slot">
+                <img src="img/products-logo-wide.png" alt="" />
+              </div>
+              <div class="cta__logo-slot">
+                <img src="img/products-logo-tall.png" alt="" />
+              </div>
+              <div class="cta__logo-slot">
+                <img src="img/products-logo-wide.png" alt="" />
+              </div>
+              <div class="cta__logo-slot">
+                <img src="img/products-logo-tall.png" alt="" />
+              </div>
+              <div class="cta__logo-slot">
+                <img src="img/products-logo-wide.png" alt="" />
+              </div>
+              <div class="cta__logo-slot">
+                <img src="img/products-logo-tall.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--cta case-single-cta">
+          <div class="container cta">
+            <div class="cta__content">
+              <h2 class="heading heading--2">今すぐお見積もり</h2>
+              <p class="text text--medium">
+                図面・条件が固まっていなくても構いません。目標と制約をお聞きしたうえで最適な進め方をご提案します。
+              </p>
+              <div class="actions actions--center">
+                <a class="btn btn--primary btn--lg" href="contact.html">お見積もり依頼</a>
+                <a class="btn btn--outline btn--lg" href="contact.html">資料請求</a>
+              </div>
+            </div>
+            <div class="cta__logos" aria-label="取引先ロゴ">
+              <div class="cta__logo-slot">
+                <img src="img/products-logo-wide.png" alt="" />
+              </div>
+              <div class="cta__logo-slot">
+                <img src="img/products-logo-tall.png" alt="" />
+              </div>
+              <div class="cta__logo-slot">
+                <img src="img/products-logo-wide.png" alt="" />
+              </div>
+              <div class="cta__logo-slot">
+                <img src="img/products-logo-tall.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section post-more" aria-labelledby="case-more-title">
+          <div class="container">
+            <div class="post-more__head">
+              <p class="tagline tagline--center">導入事例</p>
+              <h2 id="case-more-title" class="heading heading--2">他の導入事例</h2>
+              <p class="text text--medium">業種・規模を問わず、最適なソリューションをご提案しています。</p>
+            </div>
+            <div class="post-more__grid">
+              <article class="post-more-card">
+                <div class="post-more-card__img">
+                  <img src="img/section-card-image-2.png" alt="" />
+                </div>
+                <div class="post-more-card__body">
+                  <div class="post-more-card__meta">
+                    <span class="tag">食品</span>
+                    <span class="text text--small text--semibold">2024年実績</span>
+                  </div>
+                  <div class="post-more-card__text">
+                    <h3 class="heading heading--5">食品加工施設の精密制御システム</h3>
+                    <p class="text">品質管理の精度が大幅に改善された導入事例</p>
+                  </div>
+                </div>
+                <a class="btn btn--text btn--lg" href="case-single.html">
+                  詳細へ
+                  <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+                </a>
+              </article>
+              <article class="post-more-card">
+                <div class="post-more-card__img">
+                  <img src="img/section-card-image-3.png" alt="" />
+                </div>
+                <div class="post-more-card__body">
+                  <div class="post-more-card__meta">
+                    <span class="tag">医療</span>
+                    <span class="text text--small text--semibold">2023年実績</span>
+                  </div>
+                  <div class="post-more-card__text">
+                    <h3 class="heading heading--5">検査装置向け低振動ユニット</h3>
+                    <p class="text">計測再現性の向上と保守コスト削減を両立</p>
+                  </div>
+                </div>
+                <a class="btn btn--text btn--lg" href="case-single.html">
+                  詳細へ
+                  <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+                </a>
+              </article>
+              <article class="post-more-card">
+                <div class="post-more-card__img">
+                  <img src="img/section-card-image-1.png" alt="" />
+                </div>
+                <div class="post-more-card__body">
+                  <div class="post-more-card__meta">
+                    <span class="tag">製造</span>
+                    <span class="text text--small text--semibold">2024年実績</span>
+                  </div>
+                  <div class="post-more-card__text">
+                    <h3 class="heading heading--5">自動車部品工場のダンパー導入</h3>
+                    <p class="text">振動問題を解決し生産効率が向上した事例</p>
+                  </div>
+                </div>
+                <a class="btn btn--text btn--lg" href="case-single.html">
+                  詳細へ
+                  <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+                </a>
+              </article>
+            </div>
+            <div class="post-more__actions">
+              <a class="btn btn--outline btn--lg" href="cases.html">全て見る</a>
+            </div>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="logo" href="index.html" aria-label="ホーム">
+            <img src="img/logo-wide-desktop.png" alt="" width="70" height="36" />
+          </a>
+          <div class="footer__contact">
+            <div>
+              <p class="text text--small text--semibold">住所</p>
+              <p class="text text--small">東京都渋谷区道玄坂1-2-3</p>
+            </div>
+            <div>
+              <p class="text text--small text--semibold">電話</p>
+              <p class="text text--small">
+                <a class="link-underline" href="tel:+81312345678">03-1234-5678</a>
+              </p>
+              <p class="text text--small">
+                <a class="link-underline" href="mailto:info@sakamoto-test.jp">info@sakamoto-test.jp</a>
+              </p>
+            </div>
+          </div>
+          <div class="footer__social" aria-label="ソーシャル">
+            <a href="#" class="footer__social-link" aria-label="Facebook">
+              <img src="img/social-facebook.png" alt="" width="24" height="24" />
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <img src="img/social-instagram.png" alt="" width="24" height="24" />
+            </a>
+            <a href="#" class="footer__social-link" aria-label="X">
+              <img src="img/social-x.png" alt="" width="24" height="24" />
+            </a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">
+              <img src="img/social-youtube.png" alt="" width="24" height="24" />
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <nav class="footer__col" aria-label="フッター1">
+            <a class="footer__link" href="index.html">ホーム</a>
+            <a class="footer__link" href="about.html">会社紹介</a>
+            <a class="footer__link" href="products.html">製品ページ</a>
+            <a class="footer__link" href="strengths.html">強み</a>
+            <a class="footer__link" href="works.html">実績</a>
+          </nav>
+          <nav class="footer__col" aria-label="フッター2">
+            <a class="footer__link" href="recruitment.html">採用</a>
+            <a class="footer__link" href="news.html">お知らせ</a>
+            <a class="footer__link" href="cases.html">導入事例</a>
+            <a class="footer__link" href="contact.html">問い合わせ</a>
+            <a class="footer__link" href="sentakun.html">せんたくんについて</a>
+          </nav>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <div class="footer__divider" role="presentation">
+          <img src="img/divider.png" alt="" width="1280" height="1" />
+        </div>
+        <div class="footer__credits">
+          <p class="text text--small footer__copyright">© 2026 Sakamoto. All rights reserved.</p>
+          <a class="link-underline text text--small footer__privacy" href="#">プライバシーポリシー</a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        var toggle = document.getElementById("menu-toggle");
+        var drawer = document.getElementById("mobile-drawer");
+        if (!toggle || !drawer) return;
+
+        function setOpen(open) {
+          drawer.hidden = !open;
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          document.body.classList.toggle("menu-open", open);
+        }
+
+        toggle.addEventListener("click", function () {
+          setOpen(drawer.hidden);
+        });
+
+        drawer.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            setOpen(false);
+          });
+        });
+
+        window.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && !drawer.hidden) setOpen(false);
+        });
+      })();
+    </script>
+  </body>
+</html>

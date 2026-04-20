@@ -1,0 +1,482 @@
+/* 施工・製造実績 — Figma Desktop 10203:65061 / Mobile 10203:65060 */
+
+.page-works {
+  --fs-h1: 56px;
+}
+
+.works-main {
+  display: block;
+}
+
+.works-hero__inner {
+  max-width: 768px;
+}
+
+.works-hero__block {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: var(--color-text);
+}
+
+.works-hero__title {
+  margin: 0;
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+}
+
+.works-hero__lead {
+  margin: 0;
+  font-size: var(--fs-medium);
+  line-height: var(--lh-body);
+}
+
+/* Portfolio — これまでの仕事 */
+.works-portfolio__wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  align-items: center;
+  width: 100%;
+}
+
+.works-portfolio__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  align-items: center;
+  width: 100%;
+}
+
+.works-portfolio__head {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  text-align: center;
+  max-width: 768px;
+  width: 100%;
+}
+
+.works-portfolio__head .tagline {
+  margin: 0;
+}
+
+.works-portfolio__head .heading--2 {
+  margin: 0;
+}
+
+.works-portfolio__head .text--medium {
+  margin: 0;
+}
+
+.works-portfolio__head-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  width: 100%;
+}
+
+.works-portfolio__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  width: 100%;
+}
+
+.works-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.works-card__img {
+  aspect-ratio: 405 / 228;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.works-card__img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.works-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.works-card__top {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.works-card__text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.works-card__text .heading--5 {
+  margin: 0;
+}
+
+.works-card__text .text {
+  margin: 0;
+}
+
+.works-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.works-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-regular);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+}
+
+.works-card__link .btn__icon {
+  flex-shrink: 0;
+}
+
+/* 代表的な実績 + ライトボックス */
+.works-feature {
+  width: 100%;
+}
+
+.works-feature__inner {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.works-feature__content {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.works-feature__content .heading--2 {
+  margin: 0;
+}
+
+.works-feature__rich {
+  width: 100%;
+}
+
+.works-feature__rich p {
+  margin: 0 0 16px;
+  font-size: var(--fs-regular);
+  line-height: var(--lh-body);
+}
+
+.works-feature__rich p:last-child {
+  margin-bottom: 0;
+}
+
+.works-feature__media {
+  flex: 1 1 0;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.works-feature__media-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.works-feature__media-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.works-feature__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+}
+
+.works-feature__play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--color-text);
+}
+
+.works-feature__play svg {
+  display: block;
+  width: 64px;
+  height: 64px;
+}
+
+/* 対応領域 */
+.works-expertise__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  align-items: center;
+  width: 100%;
+}
+
+.works-expertise__head {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  text-align: center;
+  max-width: 768px;
+  width: 100%;
+}
+
+.works-expertise__head .tagline {
+  margin: 0;
+}
+
+.works-expertise__head-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.works-expertise__head .heading--2,
+.works-expertise__head .text--medium {
+  margin: 0;
+}
+
+.works-expertise__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+  width: 100%;
+}
+
+.works-expertise__col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.works-expertise__img {
+  aspect-ratio: 405 / 240;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.works-expertise__img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.works-expertise__body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.works-expertise__body .heading--4 {
+  margin: 0;
+}
+
+.works-expertise__body .text {
+  margin: 0;
+}
+
+.works-expertise__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CTA */
+.works-cta__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  text-align: center;
+}
+
+.works-cta__intro .heading--2,
+.works-cta__intro .text--medium {
+  margin: 0;
+}
+
+@media (max-width: 1023px) {
+  .page-works {
+    --fs-h1: 40px;
+  }
+
+  .works-hero__block {
+    gap: 20px;
+  }
+
+  .works-hero__lead {
+    font-size: var(--fs-regular);
+  }
+
+  /* Portfolio — タグライン〜見出し 12px、見出し〜リード 20px、外周 48px */
+  .works-portfolio__wrap {
+    gap: 48px;
+  }
+
+  .works-portfolio__head {
+    gap: 12px;
+  }
+
+  .works-portfolio__head-text {
+    gap: 20px;
+  }
+
+  .works-portfolio__head .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .works-portfolio__head .text--medium {
+    font-size: var(--fs-regular);
+  }
+
+  .works-portfolio__inner {
+    gap: 40px;
+    align-items: stretch;
+  }
+
+  .works-portfolio__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .works-card {
+    gap: 20px;
+  }
+
+  .works-card__img {
+    aspect-ratio: 335 / 188;
+  }
+
+  .works-card__body {
+    gap: 20px;
+  }
+
+  .works-card__text .heading--5 {
+    font-size: var(--fs-h5);
+  }
+
+  /* 代表的な実績 — 見出し36px、見出し〜本文20px、動画 335/335 */
+  .works-feature__inner {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .works-feature__content {
+    gap: 20px;
+  }
+
+  .works-feature__content .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .works-feature__media {
+    width: 100%;
+    aspect-ratio: 335 / 335;
+  }
+
+  /* 対応領域 — 見出しブロック 12px/20px、カラム画像〜本文 24px、本文内 20px */
+  .works-expertise__inner {
+    gap: 48px;
+  }
+
+  .works-expertise__head {
+    gap: 12px;
+  }
+
+  .works-expertise__head-text {
+    gap: 20px;
+  }
+
+  .works-expertise__head .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .works-expertise__head .text--medium {
+    font-size: var(--fs-regular);
+  }
+
+  .works-expertise__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .works-expertise__col {
+    gap: 24px;
+  }
+
+  .works-expertise__img {
+    aspect-ratio: 335 / 198;
+  }
+
+  .works-expertise__body {
+    gap: 20px;
+  }
+
+  .works-expertise__body .heading--4 {
+    font-size: var(--fs-h4);
+  }
+
+  .page-works .works-cta__intro {
+    gap: 20px;
+  }
+
+  .works-cta__intro .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .works-cta__intro .text--medium {
+    font-size: var(--fs-regular);
+  }
+}

@@ -1,0 +1,282 @@
+/* お知らせアーカイブ — Desktop 10203:65055 / Mobile 10203:65054（一覧部分） */
+
+.page-news {
+  --news-h1: 56px;
+}
+
+.news-main {
+  display: block;
+}
+
+.posts-archive .container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+/* ページヒーロー */
+.news-hero__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 768px;
+  color: var(--color-text);
+}
+
+.news-hero__inner h1 {
+  margin: 0;
+  font-size: var(--news-h1);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+}
+
+.news-hero__inner .text--medium {
+  margin: 0;
+}
+
+/* 記事一覧ブロック */
+.posts-archive {
+  display: block;
+  width: 100%;
+}
+
+.posts-archive__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px 32px;
+  width: 100%;
+}
+
+.posts-archive__intro {
+  flex: 1 1 280px;
+  min-width: 0;
+  max-width: 768px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.posts-archive__intro .tagline {
+  margin: 0;
+}
+
+.posts-archive__intro-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.posts-archive__intro-text .heading--2,
+.posts-archive__intro-text .text--medium {
+  margin: 0;
+}
+
+.posts-archive__action {
+  flex-shrink: 0;
+}
+
+.posts-archive__action--mobile {
+  display: none;
+}
+
+.posts-archive__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px;
+  width: 100%;
+}
+
+/* Figma Blog カード — 画像 616×346.5 */
+.archive-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.archive-card__img {
+  width: 100%;
+  aspect-ratio: 616 / 346.5;
+  position: relative;
+  overflow: hidden;
+  background: var(--color-neutral-lightest);
+}
+
+.archive-card__img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.archive-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.archive-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.archive-card__text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.archive-card__text .heading--5,
+.archive-card__text .text {
+  margin: 0;
+}
+
+.archive-card .btn--text {
+  padding: 0;
+}
+
+/* ページネーション */
+.posts-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding-top: 8px;
+}
+
+.posts-pagination__link,
+.posts-pagination__ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 12px;
+  font-size: var(--fs-regular);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  border: 1px solid transparent;
+}
+
+.posts-pagination__link:hover {
+  border-color: var(--color-text);
+}
+
+.posts-pagination__link[aria-current="page"] {
+  font-weight: 700;
+  border-color: var(--color-text);
+}
+
+.posts-pagination__ellipsis {
+  pointer-events: none;
+  border: none;
+}
+
+/* 下部 CTA（Figma CTA / 33） */
+.news-page-cta .cta__content {
+  max-width: 768px;
+}
+
+@media (max-width: 1023px) {
+  .page-news {
+    --news-h1: 40px;
+  }
+
+  .news-hero__inner {
+    gap: 20px;
+  }
+
+  .news-hero__inner .text--medium {
+    font-size: var(--fs-regular);
+  }
+
+  .posts-archive .container {
+    gap: 48px;
+  }
+
+  .posts-archive__toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .posts-archive__intro {
+    gap: 12px;
+    max-width: none;
+  }
+
+  .posts-archive__intro-text {
+    gap: 20px;
+  }
+
+  .posts-archive__intro-text .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .posts-archive__intro-text .text--medium {
+    font-size: var(--fs-regular);
+  }
+
+  .posts-archive__action--desktop {
+    display: none;
+  }
+
+  .posts-archive__action--mobile {
+    display: block;
+    align-self: flex-start;
+  }
+
+  .posts-archive__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  /* Figma: カード画像 335×221、見出し H5 = 20px */
+  .archive-card__img {
+    aspect-ratio: 335 / 221;
+  }
+
+  .archive-card .heading--5 {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .posts-pagination {
+    padding-top: 0;
+  }
+
+  /* 下部 CTA：見出し〜本文 20px、本文〜ボタン 24px */
+  .news-page-cta .cta__content {
+    gap: 0;
+  }
+
+  .news-page-cta .cta__content .heading--2 {
+    font-size: var(--fs-h2);
+    margin: 0 0 20px;
+  }
+
+  .news-page-cta .cta__content .text--medium {
+    font-size: var(--fs-regular);
+    margin: 0 0 24px;
+  }
+
+  .news-page-cta .cta__content .actions {
+    margin: 0;
+  }
+
+  .news-page-cta .cta {
+    gap: 48px;
+  }
+}

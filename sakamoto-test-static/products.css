@@ -1,0 +1,525 @@
+/* 製品ページ — Figma Desktop 10203:65065 / Mobile 10203:65064 */
+
+.page-products {
+  --fs-h1: 56px;
+}
+
+.products-main {
+  display: block;
+}
+
+/* Page hero */
+.products-hero {
+  padding: var(--section-pad-lg) var(--page-pad);
+}
+
+.products-hero__inner {
+  max-width: 768px;
+}
+
+.products-hero__title {
+  margin: 0 0 24px;
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+}
+
+.products-hero__lead {
+  margin: 0;
+  font-size: var(--fs-medium);
+  line-height: var(--lh-body);
+}
+
+/* Section shell（.section と併用で余白は styles.css に任せる） */
+.products-section__inner--wide {
+  max-width: none;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+
+.products-intro-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  max-width: 768px;
+}
+
+.products-section__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  align-items: center;
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.products-section__head {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  text-align: center;
+  max-width: 768px;
+}
+
+.products-section__head .tagline {
+  margin: 0;
+}
+
+.products-section__head .heading--2 {
+  margin: 0;
+}
+
+.products-section__head .text--medium {
+  margin: 0;
+}
+
+/* 3-column feature row */
+.products-row-3 {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+}
+
+.products-col-3 {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.products-col-3__icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.products-col-3__icon img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+/* Category cards */
+.products-cats {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+}
+
+.products-cat-card {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.products-cat-card__img {
+  aspect-ratio: 405 / 240;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.products-cat-card__img img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.products-cat-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+  align-items: center;
+}
+
+/* Split: tabs + image (フランジ / ダンパー) */
+.products-split {
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  width: 100%;
+}
+
+.products-tab-menu {
+  flex: 0 0 616px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.products-tab-link {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--color-text);
+  text-align: left;
+}
+
+.products-tab-link:first-child {
+  padding-top: 0;
+}
+
+.products-tab-link .heading--4 {
+  margin: 0;
+}
+
+.products-tab-link .text {
+  margin: 0;
+}
+
+.products-tab-media {
+  flex: 1 1 0;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.products-tab-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* その他 + アイコンリスト行 */
+.products-split--other {
+  align-items: center;
+}
+
+.products-other__grid {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+  padding: 8px 0;
+}
+
+.products-other__col {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.products-media-rect {
+  flex: 1 1 0;
+  min-width: 0;
+  aspect-ratio: 600 / 640;
+  position: relative;
+  overflow: hidden;
+}
+
+.products-media-rect img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.products-media-square {
+  flex: 1 1 0;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.products-media-square img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Icon list block */
+.products-icon-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+  padding: 8px 0;
+}
+
+.products-icon-row {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.products-icon-row__icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.products-icon-row__icon img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.products-icon-row__body {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.products-icon-row__body .heading--5 {
+  margin: 0;
+}
+
+.products-icon-row__body .text {
+  margin: 0;
+}
+
+/* Numbered feature bands 01–04 */
+.products-features-stack {
+  width: 100%;
+}
+
+.products-feature-band {
+  border-top: 1px solid var(--color-text);
+  padding: 0 var(--page-pad) var(--section-pad-lg);
+}
+
+.products-feature-band__container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-top: var(--section-pad-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.products-feature-band__meta {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  min-height: 64px;
+  font-size: var(--fs-medium);
+  font-weight: 600;
+  line-height: var(--lh-body);
+}
+
+.products-feature-band__meta-num {
+  font-family: "Roboto", sans-serif;
+}
+
+.products-feature-band__split {
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  width: 100%;
+}
+
+.products-feature-band__content {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.products-feature-band__title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.products-feature-band__title-block .tagline {
+  margin: 0;
+}
+
+.products-feature-band__title-block .heading--2 {
+  margin: 0;
+}
+
+.products-feature-band__title-block .text--medium {
+  margin: 0;
+}
+
+/* Responsive — Figma「Products • Mobile」10203:65064 */
+@media (max-width: 1023px) {
+  .page-products {
+    --fs-h1: 40px;
+  }
+
+  .products-hero {
+    padding: var(--section-pad-lg) var(--page-pad);
+  }
+
+  .products-hero__inner {
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .products-hero__title {
+    font-size: 40px;
+    margin: 0;
+  }
+
+  .products-hero__lead {
+    font-size: var(--fs-regular);
+  }
+
+  .products-section__inner--wide {
+    gap: 48px;
+  }
+
+  .products-intro-stack {
+    gap: 24px;
+  }
+
+  .products-section__inner {
+    gap: 48px;
+  }
+
+  .products-section__head {
+    gap: 12px;
+  }
+
+  .products-section__head .text--medium {
+    font-size: var(--fs-regular);
+  }
+
+  .products-row-3,
+  .products-cats {
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+  }
+
+  .products-col-3 {
+    gap: 20px;
+  }
+
+  .products-col-3,
+  .products-cat-card {
+    max-width: none;
+    width: 100%;
+  }
+
+  .products-cat-card {
+    gap: 24px;
+  }
+
+  .products-cat-card__img {
+    aspect-ratio: 335 / 198;
+  }
+
+  .products-cat-card__body {
+    gap: 20px;
+  }
+
+  .products-split {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .products-split:has(.products-tab-menu) {
+    gap: 32px;
+  }
+
+  .products-split:not(:has(.products-tab-menu)) {
+    gap: 48px;
+  }
+
+  .products-tab-menu {
+    flex: none;
+    width: 100%;
+  }
+
+  .products-tab-link {
+    gap: 12px;
+  }
+
+  .products-tab-link:first-child {
+    padding-top: 24px;
+  }
+
+  .products-tab-media {
+    aspect-ratio: 335 / 348;
+    width: 100%;
+  }
+
+  .products-other__grid {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .products-media-rect {
+    aspect-ratio: 335 / 348;
+    width: 100%;
+  }
+
+  .products-feature-band__split {
+    flex-direction: column;
+    gap: 48px;
+    align-items: stretch;
+  }
+
+  .products-feature-band__content {
+    gap: 24px;
+  }
+
+  .products-feature-band__title-block {
+    gap: 12px;
+  }
+
+  .products-feature-band__title-block .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .products-feature-band {
+    padding-left: var(--page-pad);
+    padding-right: var(--page-pad);
+  }
+
+  .products-feature-band__meta {
+    gap: 20px;
+    font-size: var(--fs-regular);
+    min-height: 64px;
+  }
+
+  .products-feature-band__container {
+    padding-top: 64px;
+    gap: 32px;
+  }
+}
+

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>お知らせ一覧 — 坂本テスト</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Roboto:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="news.css" />
+  </head>
+  <body class="page-news">
+    <header class="site-header">
+      <div class="container container--header">
+        <a class="logo" href="index.html" aria-label="ホーム">
+          <img
+            class="logo__img logo__img--desktop"
+            src="img/logo-wide-desktop.png"
+            alt=""
+            width="70"
+            height="36"
+          />
+          <img
+            class="logo__img logo__img--mobile"
+            src="img/logo-wide-mobile.png"
+            alt=""
+            width="70"
+            height="36"
+          />
+        </a>
+        <nav class="nav nav--desktop" aria-label="メイン">
+          <a class="nav__link" href="index.html">ホーム</a>
+          <a class="nav__link" href="products.html">サービス</a>
+          <a class="nav__link" href="works.html">実績</a>
+          <button type="button" class="nav__link nav__link--dropdown">
+            企業情報
+            <img
+              class="nav__chevron"
+              src="img/chevron-down.png"
+              alt=""
+              width="24"
+              height="24"
+            />
+          </button>
+        </nav>
+        <div class="header__actions header__actions--desktop">
+          <a class="btn btn--primary" href="contact.html">問い合わせ</a>
+        </div>
+        <div class="header__mobile">
+          <a class="btn btn--primary btn--compact" href="contact.html">問い合わせ</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span class="visually-hidden">メニューを開く</span>
+            <span class="menu-toggle__icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+      <div
+        id="mobile-drawer"
+        class="mobile-drawer"
+        hidden
+        role="dialog"
+        aria-modal="true"
+        aria-label="サイトメニュー"
+      >
+        <nav class="mobile-drawer__nav" aria-label="モバイルメニュー">
+          <a class="mobile-drawer__link" href="index.html">ホーム</a>
+          <a class="mobile-drawer__link" href="products.html">サービス</a>
+          <a class="mobile-drawer__link" href="strengths.html">選ばれる理由</a>
+          <a class="mobile-drawer__link" href="works.html">実績</a>
+          <a class="mobile-drawer__link" href="recruitment.html">採用</a>
+          <a class="mobile-drawer__link" href="news.html">お知らせ</a>
+          <a class="mobile-drawer__link" href="about.html">会社紹介</a>
+          <a class="mobile-drawer__link" href="contact.html">お問い合わせ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="news-main" id="main-content">
+      <section class="section news-hero" aria-labelledby="news-hero-title">
+        <div class="container">
+          <div class="news-hero__inner">
+            <h1 id="news-hero-title">お知らせ一覧</h1>
+            <p class="text text--medium">
+              製品の更新情報から採用ニュースまで、当社の最新情報をお届けします。事業の進展や新しい取り組みについて、定期的にお伝えしていきます。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section posts-archive" id="posts" aria-labelledby="posts-archive-title">
+        <div class="container">
+          <div class="posts-archive__toolbar">
+            <div class="posts-archive__intro">
+              <p class="tagline">Blog</p>
+              <div class="posts-archive__intro-text">
+                <h2 id="posts-archive-title" class="heading heading--2">
+                  最新のお知らせ
+                </h2>
+                <p class="text text--medium">
+                  技術情報、導入事例、イベント出展など、記事をカテゴリから探せます。
+                </p>
+              </div>
+            </div>
+            <div class="posts-archive__action posts-archive__action--desktop">
+              <a class="btn btn--outline btn--lg" href="index.html">トップへ戻る</a>
+            </div>
+          </div>
+
+          <div class="posts-archive__grid">
+            <article class="archive-card">
+              <div class="archive-card__img">
+                <img src="img/blog-thumb.png" alt="" />
+              </div>
+              <div class="archive-card__body">
+                <div class="archive-card__meta">
+                  <span class="tag">お知らせ</span>
+                  <span class="text text--small text--semibold">2分で読める</span>
+                </div>
+                <div class="archive-card__text">
+                  <h3 class="heading heading--5">新しい機能がリリースされました</h3>
+                  <p class="text">
+                    製品の機能が大幅に拡張されました。詳細はこちらをご覧ください。
+                  </p>
+                </div>
+              </div>
+              <a class="btn btn--text btn--lg" href="news-single.html">
+                詳しく見る
+                <img
+                  class="btn__icon"
+                  src="img/chevron-right.png"
+                  alt=""
+                  width="24"
+                  height="24"
+                />
+              </a>
+            </article>
+
+            <article class="archive-card">
+              <div class="archive-card__img">
+                <img src="img/section-card-image-1.png" alt="" />
+              </div>
+              <div class="archive-card__body">
+                <div class="archive-card__meta">
+                  <span class="tag">製品情報</span>
+                  <span class="text text--small text--semibold">3分で読める</span>
+                </div>
+                <div class="archive-card__text">
+                  <h3 class="heading heading--5">導入事例を公開しました</h3>
+                  <p class="text">
+                    複数の企業での導入実績をご紹介しています。成功事例をご参考ください。
+                  </p>
+                </div>
+              </div>
+              <a class="btn btn--text btn--lg" href="#">
+                詳しく見る
+                <img
+                  class="btn__icon"
+                  src="img/chevron-right.png"
+                  alt=""
+                  width="24"
+                  height="24"
+                />
+              </a>
+            </article>
+
+            <article class="archive-card">
+              <div class="archive-card__img">
+                <img src="img/blog-thumb.png" alt="" />
+              </div>
+              <div class="archive-card__body">
+                <div class="archive-card__meta">
+                  <span class="tag">技術</span>
+                  <span class="text text--small text--semibold">3分で読める</span>
+                </div>
+                <div class="archive-card__text">
+                  <h3 class="heading heading--5">新型ダンパーの製造技術を公開</h3>
+                  <p class="text">
+                    最新の製造工程で実現した、より効率的なダンパーの開発について解説します。
+                  </p>
+                </div>
+              </div>
+              <a class="btn btn--text btn--lg" href="#">
+                詳しく見る
+                <img
+                  class="btn__icon"
+                  src="img/chevron-right.png"
+                  alt=""
+                  width="24"
+                  height="24"
+                />
+              </a>
+            </article>
+
+            <article class="archive-card">
+              <div class="archive-card__img">
+                <img src="img/section-card-image-2.png" alt="" />
+              </div>
+              <div class="archive-card__body">
+                <div class="archive-card__meta">
+                  <span class="tag">実績</span>
+                  <span class="text text--small text--semibold">4分で読める</span>
+                </div>
+                <div class="archive-card__text">
+                  <h3 class="heading heading--5">大型商業施設への納入事例</h3>
+                  <p class="text">
+                    複雑な仕様を要求された大型プロジェクトで、カスタム製造の力を発揮した事例です。
+                  </p>
+                </div>
+              </div>
+              <a class="btn btn--text btn--lg" href="#">
+                詳しく見る
+                <img
+                  class="btn__icon"
+                  src="img/chevron-right.png"
+                  alt=""
+                  width="24"
+                  height="24"
+                />
+              </a>
+            </article>
+
+            <article class="archive-card">
+              <div class="archive-card__img">
+                <img src="img/blog-thumb.png" alt="" />
+              </div>
+              <div class="archive-card__body">
+                <div class="archive-card__meta">
+                  <span class="tag">ニュース</span>
+                  <span class="text text--small text--semibold">2分で読める</span>
+                </div>
+                <div class="archive-card__text">
+                  <h3 class="heading heading--5">業界展示会への出展のお知らせ</h3>
+                  <p class="text">
+                    来月開催される業界展示会に出展します。新製品もご紹介予定です。
+                  </p>
+                </div>
+              </div>
+              <a class="btn btn--text btn--lg" href="#">
+                詳しく見る
+                <img
+                  class="btn__icon"
+                  src="img/chevron-right.png"
+                  alt=""
+                  width="24"
+                  height="24"
+                />
+              </a>
+            </article>
+
+            <article class="archive-card">
+              <div class="archive-card__img">
+                <img src="img/section-card-image-3.png" alt="" />
+              </div>
+              <div class="archive-card__body">
+                <div class="archive-card__meta">
+                  <span class="tag">採用情報</span>
+                  <span class="text text--small text--semibold">4分で読める</span>
+                </div>
+                <div class="archive-card__text">
+                  <h3 class="heading heading--5">チームメンバーを募集しています</h3>
+                  <p class="text">
+                    製造・開発の各ポジションで仲間を募集しています。詳細は募集要項をご覧ください。
+                  </p>
+                </div>
+              </div>
+              <a class="btn btn--text btn--lg" href="#">
+                詳しく見る
+                <img
+                  class="btn__icon"
+                  src="img/chevron-right.png"
+                  alt=""
+                  width="24"
+                  height="24"
+                />
+              </a>
+            </article>
+          </div>
+
+          <div class="posts-archive__action posts-archive__action--mobile">
+            <a class="btn btn--outline btn--lg" href="index.html">トップへ戻る</a>
+          </div>
+
+          <nav class="posts-pagination" aria-label="ページ送り">
+            <a class="posts-pagination__link" href="#" aria-current="page">1</a>
+            <a class="posts-pagination__link" href="#">2</a>
+            <a class="posts-pagination__link" href="#">3</a>
+            <span class="posts-pagination__ellipsis" aria-hidden="true">…</span>
+            <a class="posts-pagination__link" href="#">8</a>
+            <a class="posts-pagination__link" href="#">次へ</a>
+          </nav>
+        </div>
+      </section>
+
+      <section class="section section--cta news-page-cta">
+        <div class="container cta">
+          <div class="cta__content">
+            <h2 class="heading heading--2">次のステップへ</h2>
+            <p class="text text--medium">
+              製品の詳しい内容や導入についてのご質問は、いつでもお気軽にお問い合わせください。
+            </p>
+            <div class="actions actions--center">
+              <a class="btn btn--primary btn--lg" href="products.html">製品</a>
+              <a class="btn btn--outline btn--lg" href="contact.html">問い合わせ</a>
+            </div>
+          </div>
+          <div class="cta__logos" aria-label="取引先ロゴ">
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-wide.png" alt="" />
+            </div>
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-tall.png" alt="" />
+            </div>
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-wide.png" alt="" />
+            </div>
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-tall.png" alt="" />
+            </div>
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-wide.png" alt="" />
+            </div>
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-tall.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="logo" href="index.html" aria-label="ホーム">
+            <img
+              src="img/logo-wide-desktop.png"
+              alt=""
+              width="70"
+              height="36"
+            />
+          </a>
+          <div class="footer__contact">
+            <div>
+              <p class="text text--small text--semibold">住所</p>
+              <p class="text text--small">東京都渋谷区道玄坂1-2-3</p>
+            </div>
+            <div>
+              <p class="text text--small text--semibold">電話</p>
+              <p class="text text--small">
+                <a class="link-underline" href="tel:+81312345678">03-1234-5678</a>
+              </p>
+              <p class="text text--small">
+                <a class="link-underline" href="mailto:info@sakamoto-test.jp"
+                  >info@sakamoto-test.jp</a
+                >
+              </p>
+            </div>
+          </div>
+          <div class="footer__social" aria-label="ソーシャル">
+            <a href="#" class="footer__social-link" aria-label="Facebook">
+              <img src="img/social-facebook.png" alt="" width="24" height="24" />
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <img src="img/social-instagram.png" alt="" width="24" height="24" />
+            </a>
+            <a href="#" class="footer__social-link" aria-label="X">
+              <img src="img/social-x.png" alt="" width="24" height="24" />
+            </a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">
+              <img src="img/social-youtube.png" alt="" width="24" height="24" />
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <nav class="footer__col" aria-label="フッター1">
+            <a class="footer__link" href="index.html">ホーム</a>
+            <a class="footer__link" href="about.html">会社紹介</a>
+            <a class="footer__link" href="products.html">製品ページ</a>
+            <a class="footer__link" href="strengths.html">強み</a>
+            <a class="footer__link" href="works.html">実績</a>
+          </nav>
+          <nav class="footer__col" aria-label="フッター2">
+            <a class="footer__link" href="recruitment.html">採用</a>
+            <a class="footer__link" href="news.html">お知らせ</a>
+            <a class="footer__link" href="#">導入事例</a>
+            <a class="footer__link" href="contact.html">問い合わせ</a>
+            <a class="footer__link" href="sentakun.html">せんたくんについて</a>
+          </nav>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <div class="footer__divider" role="presentation">
+          <img src="img/divider.png" alt="" width="1280" height="1" />
+        </div>
+        <div class="footer__credits">
+          <p class="text text--small footer__copyright">
+            © 2026 Sakamoto. All rights reserved.
+          </p>
+          <a class="link-underline text text--small footer__privacy" href="#">プライバシーポリシー</a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        var toggle = document.getElementById("menu-toggle");
+        var drawer = document.getElementById("mobile-drawer");
+        if (!toggle || !drawer) return;
+
+        function setOpen(open) {
+          drawer.hidden = !open;
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          document.body.classList.toggle("menu-open", open);
+        }
+
+        toggle.addEventListener("click", function () {
+          setOpen(drawer.hidden);
+        });
+
+        drawer.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            setOpen(false);
+          });
+        });
+
+        window.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && !drawer.hidden) setOpen(false);
+        });
+      })();
+    </script>
+  </body>
+</html>

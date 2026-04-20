@@ -1,0 +1,199 @@
+/* 選ばれる理由 — Figma Desktop 10203:65063 / Mobile 10203:65062 */
+
+.page-strengths {
+  --fs-h1: 56px;
+}
+
+.strengths-main {
+  display: block;
+}
+
+.strengths-hero__inner {
+  max-width: 768px;
+}
+
+.strengths-hero__block {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: var(--color-text);
+}
+
+.strengths-hero__title {
+  margin: 0;
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+}
+
+.strengths-hero__lead {
+  margin: 0;
+  font-size: var(--fs-medium);
+  line-height: var(--lh-body);
+}
+
+.strengths-row__inner {
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  width: 100%;
+}
+
+.strengths-row__content {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.strengths-row__title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.strengths-row__icon {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.strengths-row__icon img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.strengths-row__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.strengths-row__text .heading--2 {
+  margin: 0;
+}
+
+.strengths-row__text .text--medium {
+  margin: 0;
+}
+
+.strengths-row__media {
+  flex: 1 1 0;
+  min-width: 0;
+  aspect-ratio: 600 / 640;
+  position: relative;
+  overflow: hidden;
+}
+
+.strengths-row__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.strengths-row .actions {
+  gap: 24px;
+}
+
+.strengths-row--reverse .strengths-row__inner {
+  flex-direction: row-reverse;
+}
+
+/* CTA — 見出しとリードの間 24px（Figma CTA / 33） */
+.strengths-cta__intro {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  text-align: center;
+}
+
+.strengths-cta__intro .heading--2,
+.strengths-cta__intro .text--medium {
+  margin: 0;
+}
+
+/* Mobile — Figma「Strengths • Mobile」10203:65062 */
+@media (max-width: 1023px) {
+  .page-strengths {
+    --fs-h1: 40px;
+  }
+
+  /* ヒーロー: 見出し40px / リード16px / ブロック間20px / セクション縦64pxは styles.css の --section-pad-lg */
+  .strengths-hero__block {
+    gap: 20px;
+  }
+
+  .strengths-hero__lead {
+    font-size: var(--fs-regular);
+  }
+
+  /* 行: テキスト→画像の順（画像は下）。外周 gap 48px */
+  .strengths-row__inner {
+    flex-direction: column;
+    gap: 48px;
+    align-items: stretch;
+  }
+
+  .strengths-row--reverse .strengths-row__inner {
+    flex-direction: column;
+  }
+
+  .strengths-row__content {
+    gap: 24px;
+  }
+
+  .strengths-row__title-block {
+    gap: 20px;
+  }
+
+  .strengths-row__text {
+    gap: 20px;
+  }
+
+  .strengths-row__text .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .strengths-row__text .text--medium {
+    font-size: var(--fs-regular);
+  }
+
+  .strengths-row__media {
+    width: 100%;
+  }
+
+  /* プレースホルダ画像比率（Figmaでブロックごとに微妙に異なる） */
+  .strengths-main > .strengths-row:nth-child(2) .strengths-row__media,
+  .strengths-main > .strengths-row:nth-child(4) .strengths-row__media {
+    aspect-ratio: 334 / 348;
+  }
+
+  .strengths-main > .strengths-row:nth-child(3) .strengths-row__media,
+  .strengths-main > .strengths-row:nth-child(5) .strengths-row__media {
+    aspect-ratio: 335 / 375;
+  }
+
+  /* CTA: 見出し36px / 本文16px / 見出し〜本文20px（コンテナ全体は gap 48 + 24 は styles の .cta ） */
+  .page-strengths .strengths-cta__intro {
+    gap: 20px;
+  }
+
+  .page-strengths .strengths-cta__intro .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .page-strengths .strengths-cta__intro .text--medium {
+    font-size: var(--fs-regular);
+  }
+}

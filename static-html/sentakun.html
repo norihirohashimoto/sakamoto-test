@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>せんたくんについて — 坂本テスト</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&family=Roboto:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="sentakun.css" />
+  </head>
+  <body class="page-sentakun">
+    <header class="site-header">
+      <div class="container container--header">
+        <a class="logo" href="index.html" aria-label="ホーム">
+          <img
+            class="logo__img logo__img--desktop"
+            src="img/logo-wide-desktop.png"
+            alt=""
+            width="70"
+            height="36"
+          />
+          <img
+            class="logo__img logo__img--mobile"
+            src="img/logo-wide-mobile.png"
+            alt=""
+            width="70"
+            height="36"
+          />
+        </a>
+        <nav class="nav nav--desktop" aria-label="メイン">
+          <a class="nav__link" href="index.html">ホーム</a>
+          <a class="nav__link" href="products.html">サービス</a>
+          <a class="nav__link" href="works.html">実績</a>
+          <button type="button" class="nav__link nav__link--dropdown">
+            企業情報
+            <img class="nav__chevron" src="img/chevron-down.png" alt="" width="24" height="24" />
+          </button>
+        </nav>
+        <div class="header__actions header__actions--desktop">
+          <a class="btn btn--primary" href="contact.html">問い合わせ</a>
+        </div>
+        <div class="header__mobile">
+          <a class="btn btn--primary btn--compact" href="contact.html">問い合わせ</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <span class="visually-hidden">メニューを開く</span>
+            <span class="menu-toggle__icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+      <div
+        id="mobile-drawer"
+        class="mobile-drawer"
+        hidden
+        role="dialog"
+        aria-modal="true"
+        aria-label="サイトメニュー"
+      >
+        <nav class="mobile-drawer__nav" aria-label="モバイルメニュー">
+          <a class="mobile-drawer__link" href="index.html">ホーム</a>
+          <a class="mobile-drawer__link" href="products.html">サービス</a>
+          <a class="mobile-drawer__link" href="strengths.html">選ばれる理由</a>
+          <a class="mobile-drawer__link" href="works.html">実績</a>
+          <a class="mobile-drawer__link" href="recruitment.html">採用</a>
+          <a class="mobile-drawer__link" href="news.html">お知らせ</a>
+          <a class="mobile-drawer__link" href="sentakun.html">せんたくんについて</a>
+          <a class="mobile-drawer__link" href="about.html">会社紹介</a>
+          <a class="mobile-drawer__link" href="contact.html">お問い合わせ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="section sentakun-hero" aria-labelledby="sentakun-hero-title">
+        <div class="container">
+          <div class="sentakun-hero__inner">
+            <div class="sentakun-hero__content">
+              <h1 id="sentakun-hero-title" class="sentakun-hero__title">靴の汚れ、簡単に落とせる</h1>
+              <p class="sentakun-hero__lead">
+                現場でも家庭でも使えるシューズクリーナー。せんたくんなら、面倒な靴洗いが一瞬で終わる。
+              </p>
+              <div class="sentakun-hero__actions">
+                <a class="btn btn--primary btn--lg" href="contact.html">購入</a>
+                <a class="btn btn--outline btn--lg" href="contact.html">問い合わせ</a>
+              </div>
+            </div>
+            <div class="sentakun-hero__media">
+              <img src="img/section-card-image-1.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sentakun-split" aria-labelledby="sentakun-worry-title">
+        <div class="container">
+          <div class="sentakun-split__inner">
+            <div class="sentakun-split__content">
+              <div class="sentakun-split__head">
+                <p class="sentakun-tagline">悩み</p>
+                <h2 id="sentakun-worry-title" class="sentakun-split__title">靴の汚れ、毎日のストレス</h2>
+                <p class="sentakun-split__text">
+                  工場や建設現場で靴が汚れるのは当たり前。だが家に帰ってからの洗浄は手間がかかる。毎日のように繰り返される靴洗いは、時間も労力も奪っていく。
+                </p>
+              </div>
+              <div class="sentakun-icon-row">
+                <div class="sentakun-icon-item">
+                  <div class="sentakun-icon-item__icon" aria-hidden="true">
+                    <img src="img/products-i-order.png" alt="" width="48" height="48" />
+                  </div>
+                  <h3 class="sentakun-icon-item__title">すぐ汚れる</h3>
+                  <p class="sentakun-icon-item__p">
+                    現場で働けば、靴の汚れは避けられない。毎日のように泥や汚れが付着する。
+                  </p>
+                </div>
+                <div class="sentakun-icon-item">
+                  <div class="sentakun-icon-item__icon" aria-hidden="true">
+                    <img src="img/products-i-precision.png" alt="" width="48" height="48" />
+                  </div>
+                  <h3 class="sentakun-icon-item__title">洗うのが面倒</h3>
+                  <p class="sentakun-icon-item__p">
+                    ブラシでこすり、水で流す。その繰り返しは疲れを呼ぶ。時間がもったいない。
+                  </p>
+                </div>
+              </div>
+              <div class="sentakun-split__actions">
+                <a class="btn btn--outline btn--lg" href="#sentakun-solution">解決策を見る</a>
+                <a class="btn btn--text btn--lg" href="#sentakun-solution">
+                  くわしく
+                  <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+                </a>
+              </div>
+            </div>
+            <div class="sentakun-split__media">
+              <img src="img/section-card-image-2.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sentakun-solution" id="sentakun-solution" aria-labelledby="sentakun-solution-title">
+        <div class="container">
+          <div class="sentakun-solution__head">
+            <p class="sentakun-tagline">解決</p>
+            <h2 id="sentakun-solution-title" class="sentakun-solution__title">せんたくんが靴の悩みを解決する</h2>
+            <p class="sentakun-solution__lead">
+              手軽に使えて、時間を節約できる。汚れた靴も一瞬でキレイになる。
+            </p>
+            <div class="sentakun-solution__actions">
+              <a class="btn btn--outline btn--lg" href="products.html">詳しく</a>
+              <a class="btn btn--text btn--lg" href="products.html">
+                くわしく
+                <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+              </a>
+            </div>
+          </div>
+          <div class="sentakun-solution__body">
+            <div class="sentakun-solution__figure">
+              <img src="img/section-card-image-2.png" alt="" />
+            </div>
+            <div class="sentakun-tablist" role="list">
+              <div class="sentakun-tablist__item" role="listitem">
+                <h3>手軽さ</h3>
+                <p>複雑な操作は不要。誰でも簡単に使える設計だ。</p>
+              </div>
+              <div class="sentakun-tablist__item" role="listitem">
+                <h3>時短</h3>
+                <p>靴洗いの時間を大幅に短縮できる。毎日の負担が減る。</p>
+              </div>
+              <div class="sentakun-tablist__item" role="listitem">
+                <h3>高い洗浄力</h3>
+                <p>泥や汚れもしっかり落とせる。キレイな仕上がりが約束される。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sentakun-features" aria-labelledby="sentakun-features-title">
+        <div class="container">
+          <div class="sentakun-section-head">
+            <p class="sentakun-tagline">特徴</p>
+            <h2 id="sentakun-features-title" class="sentakun-section-head__title">せんたくんの3つの強み</h2>
+            <p class="sentakun-section-head__text">
+              コンパクトで持ち運べる。どこでも使える実用性がある。
+            </p>
+          </div>
+          <div class="sentakun-features__grid">
+            <div class="sentakun-feature-card">
+              <div class="sentakun-feature-card__icon" aria-hidden="true">
+                <img src="img/products-i-valve.png" alt="" width="48" height="48" />
+              </div>
+              <h3 class="sentakun-feature-card__title">ポケットサイズで持ち運べる</h3>
+              <p class="sentakun-feature-card__p">現場にも家にも、どこへでも連れていける。</p>
+            </div>
+            <div class="sentakun-feature-card">
+              <div class="sentakun-feature-card__icon" aria-hidden="true">
+                <img src="img/products-i-design.png" alt="" width="48" height="48" />
+              </div>
+              <h3 class="sentakun-feature-card__title">強力な洗浄機能を搭載</h3>
+              <p class="sentakun-feature-card__p">小さくても洗浄力は本物だ。</p>
+            </div>
+            <div class="sentakun-feature-card">
+              <div class="sentakun-feature-card__icon" aria-hidden="true">
+                <img src="img/products-i-precision.png" alt="" width="48" height="48" />
+              </div>
+              <h3 class="sentakun-feature-card__title">毎日使える耐久性</h3>
+              <p class="sentakun-feature-card__p">長く使い続けられる品質で作られている。</p>
+            </div>
+          </div>
+          <div class="sentakun-center-actions">
+            <a class="btn btn--outline btn--lg" href="products.html">詳しく</a>
+            <a class="btn btn--text btn--lg" href="products.html">
+              くわしく
+              <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sentakun-scenes" aria-labelledby="sentakun-scenes-title">
+        <div class="container">
+          <div class="sentakun-section-head">
+            <p class="sentakun-tagline">活躍</p>
+            <h2 id="sentakun-scenes-title" class="sentakun-section-head__title">あらゆる現場で活躍するせんたくん</h2>
+            <p class="sentakun-section-head__text">
+              工場から家庭まで、どこでも靴の汚れは問題だ。せんたくんはそのすべての場面で活躍する。
+            </p>
+          </div>
+          <div class="sentakun-scenes__grid">
+            <article class="sentakun-scene-card">
+              <div class="sentakun-scene-card__img">
+                <img src="img/section-card-image-3.png" alt="" />
+              </div>
+              <div class="sentakun-scene-card__body">
+                <h3 class="sentakun-scene-card__title">工場での使用</h3>
+                <p class="sentakun-scene-card__p">毎日の作業で汚れた靴も、すぐにキレイにできる。</p>
+              </div>
+            </article>
+            <article class="sentakun-scene-card">
+              <div class="sentakun-scene-card__img">
+                <img src="img/section-card-image-1.png" alt="" />
+              </div>
+              <div class="sentakun-scene-card__body">
+                <h3 class="sentakun-scene-card__title">建設現場での使用</h3>
+                <p class="sentakun-scene-card__p">泥や砂が付きやすい現場こそ、せんたくんの出番だ。</p>
+              </div>
+            </article>
+            <article class="sentakun-scene-card">
+              <div class="sentakun-scene-card__img">
+                <img src="img/section-card-image-2.png" alt="" />
+              </div>
+              <div class="sentakun-scene-card__body">
+                <h3 class="sentakun-scene-card__title">家庭での使用</h3>
+                <p class="sentakun-scene-card__p">帰宅後の靴洗いも、もう面倒ではない。</p>
+              </div>
+            </article>
+          </div>
+          <div class="sentakun-center-actions">
+            <a class="btn btn--outline btn--lg" href="products.html">詳しく</a>
+            <a class="btn btn--text btn--lg" href="products.html">
+              くわしく
+              <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sentakun-timeline" aria-labelledby="sentakun-timeline-title">
+        <h2 id="sentakun-timeline-title" class="visually-hidden">使い方のステップ</h2>
+        <div class="container">
+          <div class="sentakun-timeline-intro">
+            <p class="sentakun-timeline-intro__step-label">ステップ</p>
+            <p class="sentakun-timeline-intro__num" aria-hidden="true">1</p>
+            <p class="sentakun-timeline-intro__text">水を入れる</p>
+            <div class="sentakun-timeline-intro__actions">
+              <p class="sentakun-timeline-note">タンクに水を注ぐ。これだけで準備は完了だ。</p>
+              <a class="btn btn--text btn--lg" href="#sentakun-step-2">
+                次へ
+                <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+              </a>
+            </div>
+          </div>
+
+          <div class="sentakun-timeline-row" id="sentakun-step-2">
+            <div class="sentakun-timeline-col sentakun-timeline-col--media">
+              <img src="img/section-card-image-2.png" alt="" />
+            </div>
+            <div class="sentakun-timeline-track" aria-hidden="true">
+              <span class="sentakun-timeline-dot"></span>
+            </div>
+            <div class="sentakun-timeline-col sentakun-timeline-col--text">
+              <p class="sentakun-timeline-step-label">ステップ</p>
+              <p class="sentakun-timeline-step-num">2</p>
+              <p class="sentakun-timeline-lead">靴をセットする</p>
+              <div class="sentakun-timeline-actions">
+                <p class="sentakun-timeline-note">汚れた靴を装置に置く。位置を合わせるだけで良い。</p>
+                <a class="btn btn--text btn--lg" href="#sentakun-step-3">
+                  次へ
+                  <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="sentakun-timeline-row sentakun-timeline-row--reverse" id="sentakun-step-3">
+            <div class="sentakun-timeline-col sentakun-timeline-col--text sentakun-timeline-col--text-right">
+              <p class="sentakun-timeline-step-label">ステップ</p>
+              <p class="sentakun-timeline-step-num">3</p>
+              <p class="sentakun-timeline-lead">スイッチを入れる</p>
+              <div class="sentakun-timeline-actions">
+                <p class="sentakun-timeline-note">ボタンを押すと自動で洗浄が始まる。待つだけで済む。</p>
+                <a class="btn btn--text btn--lg" href="#sentakun-step-4">
+                  次へ
+                  <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+                </a>
+              </div>
+            </div>
+            <div class="sentakun-timeline-track" aria-hidden="true">
+              <span class="sentakun-timeline-dot"></span>
+            </div>
+            <div class="sentakun-timeline-col sentakun-timeline-col--media">
+              <img src="img/section-card-image-3.png" alt="" />
+            </div>
+          </div>
+
+          <div class="sentakun-timeline-row" id="sentakun-step-4">
+            <div class="sentakun-timeline-col sentakun-timeline-col--media">
+              <img src="img/section-card-image-1.png" alt="" />
+            </div>
+            <div class="sentakun-timeline-track" aria-hidden="true">
+              <span class="sentakun-timeline-dot"></span>
+            </div>
+            <div class="sentakun-timeline-col sentakun-timeline-col--text">
+              <p class="sentakun-timeline-step-label">ステップ</p>
+              <p class="sentakun-timeline-step-num">4</p>
+              <p class="sentakun-timeline-lead">完了</p>
+              <div class="sentakun-timeline-actions">
+                <p class="sentakun-timeline-note">キレイになった靴を取り出す。これで終わりだ。</p>
+                <a class="btn btn--primary btn--lg" href="contact.html">購入</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="sentakun-timeline-row sentakun-timeline-row--reverse">
+            <div class="sentakun-timeline-col sentakun-timeline-col--text sentakun-timeline-col--text-right">
+              <p class="sentakun-timeline-step-label">お手入れのコツ</p>
+              <h3 class="sentakun-timeline-subtitle">定期的なメンテナンス</h3>
+              <p class="sentakun-timeline-lead">
+                タンクやブラシをこまめに洗うと、いつまでも快適に使い続けられます。付属の説明書に沿ってお手入れしてください。
+              </p>
+              <div class="sentakun-timeline-actions">
+                <a class="btn btn--outline btn--lg" href="contact.html">問い合わせ</a>
+                <a class="btn btn--text btn--lg" href="products.html">
+                  製品詳細
+                  <img class="btn__icon" src="img/chevron-right.png" alt="" width="24" height="24" />
+                </a>
+              </div>
+            </div>
+            <div class="sentakun-timeline-track" aria-hidden="true">
+              <span class="sentakun-timeline-dot"></span>
+            </div>
+            <div class="sentakun-timeline-col sentakun-timeline-col--media">
+              <img src="img/section-card-image-2.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sentakun-testimonials" aria-labelledby="sentakun-testimonials-title">
+        <div class="container">
+          <div class="sentakun-testimonials__head">
+            <h2 id="sentakun-testimonials-title" class="sentakun-testimonials__title">評価</h2>
+            <p class="sentakun-testimonials__lead">実際に使った人たちの声</p>
+          </div>
+          <div class="sentakun-testimonials__grid">
+            <blockquote class="sentakun-quote">
+              <p class="sentakun-stars" aria-label="5段階評価5">★★★★★</p>
+              <p class="sentakun-quote__text">「毎日の靴洗いが本当に楽になった。時間が浮く。」</p>
+              <div class="sentakun-quote__person">
+                <div class="sentakun-quote__avatar">
+                  <img src="img/avatar.png" alt="" width="56" height="56" />
+                </div>
+                <p class="sentakun-quote__name">田中太郎</p>
+                <p class="sentakun-quote__role">工場勤務</p>
+                <div class="sentakun-quote__logo">
+                  <img src="img/products-logo-wide.png" alt="" />
+                </div>
+              </div>
+            </blockquote>
+            <blockquote class="sentakun-quote">
+              <p class="sentakun-stars" aria-label="5段階評価5">★★★★★</p>
+              <p class="sentakun-quote__text">「現場で靴が汚れても、帰宅後の手間がない。助かっている。」</p>
+              <div class="sentakun-quote__person">
+                <div class="sentakun-quote__avatar">
+                  <img src="img/avatar.png" alt="" width="56" height="56" />
+                </div>
+                <p class="sentakun-quote__name">佐藤花子</p>
+                <p class="sentakun-quote__role">建設現場監督</p>
+                <div class="sentakun-quote__logo">
+                  <img src="img/products-logo-tall.png" alt="" />
+                </div>
+              </div>
+            </blockquote>
+            <blockquote class="sentakun-quote">
+              <p class="sentakun-stars" aria-label="5段階評価5">★★★★★</p>
+              <p class="sentakun-quote__text">「小さいのに洗浄力がある。家庭用として最適だ。」</p>
+              <div class="sentakun-quote__person">
+                <div class="sentakun-quote__avatar">
+                  <img src="img/avatar.png" alt="" width="56" height="56" />
+                </div>
+                <p class="sentakun-quote__name">鈴木次郎</p>
+                <p class="sentakun-quote__role">営業職</p>
+                <div class="sentakun-quote__logo">
+                  <img src="img/products-logo-wide.png" alt="" />
+                </div>
+              </div>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="section sentakun-faq" aria-labelledby="sentakun-faq-title">
+        <div class="container">
+          <div class="sentakun-faq__inner">
+            <div class="sentakun-faq__aside">
+              <h2 id="sentakun-faq-title" class="sentakun-faq__title">質問</h2>
+              <p class="sentakun-faq__lead">
+                よくある質問にお答えします。不明な点があれば、お気軽にお問い合わせください。
+              </p>
+              <a class="btn btn--outline btn--lg" href="contact.html">問い合わせ</a>
+            </div>
+            <div class="sentakun-faq__list">
+              <details open>
+                <summary>水は毎回必要ですか</summary>
+                <div class="sentakun-faq__answer">
+                  <p>
+                    はい、毎回新しい水を使用することをお勧めします。水の量は少量で十分です。タンクの目盛りまで入れるだけで良い。
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>どれくらい使い続けられますか</summary>
+                <div class="sentakun-faq__answer">
+                  <p>
+                    適切に使用すれば、数年間の使用に耐えます。定期的なメンテナンスで寿命が延びます。消耗品の交換時期については、付属の説明書を参照してください。
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>電源は必要ですか</summary>
+                <div class="sentakun-faq__answer">
+                  <p>
+                    はい、電池式です。単4電池2本で動作します。電池の交換は簡単で、誰でもできます。
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>どんな靴にも使えますか</summary>
+                <div class="sentakun-faq__answer">
+                  <p>
+                    ほとんどの靴に対応しています。ただし、特殊な素材の靴は事前にご確認ください。詳しくは説明書をご覧ください。
+                  </p>
+                </div>
+              </details>
+              <details>
+                <summary>修理や交換は可能ですか</summary>
+                <div class="sentakun-faq__answer">
+                  <p>
+                    故障時は修理対応が可能です。保証期間内であれば無償で対応します。詳細はお問い合わせください。
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--cta sentakun-cta" aria-labelledby="sentakun-cta-title">
+        <div class="container cta">
+          <div class="cta__content">
+            <h2 id="sentakun-cta-title" class="heading heading--2">次のステップへ</h2>
+            <p class="text text--medium">せんたくんで靴の悩みを解決する</p>
+            <div class="actions actions--center">
+              <a class="btn btn--primary btn--lg" href="contact.html">汚れた靴も、簡単に。今すぐ始めよう。</a>
+              <a class="btn btn--outline btn--lg" href="contact.html">購入</a>
+            </div>
+          </div>
+          <div class="cta__logos" aria-label="パートナーロゴ">
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-wide.png" alt="" />
+            </div>
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-tall.png" alt="" />
+            </div>
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-wide.png" alt="" />
+            </div>
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-tall.png" alt="" />
+            </div>
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-wide.png" alt="" />
+            </div>
+            <div class="cta__logo-slot">
+              <img src="img/products-logo-tall.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a class="logo" href="index.html" aria-label="ホーム">
+            <img src="img/logo-wide-desktop.png" alt="" width="70" height="36" />
+          </a>
+          <div class="footer__contact">
+            <div>
+              <p class="text text--small text--semibold">住所</p>
+              <p class="text text--small">東京都渋谷区道玄坂1-2-3</p>
+            </div>
+            <div>
+              <p class="text text--small text--semibold">電話</p>
+              <p class="text text--small">
+                <a class="link-underline" href="tel:+81312345678">03-1234-5678</a>
+              </p>
+              <p class="text text--small">
+                <a class="link-underline" href="mailto:info@sakamoto-test.jp">info@sakamoto-test.jp</a>
+              </p>
+            </div>
+          </div>
+          <div class="footer__social" aria-label="ソーシャル">
+            <a href="#" class="footer__social-link" aria-label="Facebook">
+              <img src="img/social-facebook.png" alt="" width="24" height="24" />
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <img src="img/social-instagram.png" alt="" width="24" height="24" />
+            </a>
+            <a href="#" class="footer__social-link" aria-label="X">
+              <img src="img/social-x.png" alt="" width="24" height="24" />
+            </a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">
+              <img src="img/social-youtube.png" alt="" width="24" height="24" />
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <nav class="footer__col" aria-label="フッター1">
+            <a class="footer__link" href="index.html">ホーム</a>
+            <a class="footer__link" href="about.html">会社紹介</a>
+            <a class="footer__link" href="products.html">製品ページ</a>
+            <a class="footer__link" href="strengths.html">強み</a>
+            <a class="footer__link" href="works.html">実績</a>
+          </nav>
+          <nav class="footer__col" aria-label="フッター2">
+            <a class="footer__link" href="recruitment.html">採用</a>
+            <a class="footer__link" href="news.html">お知らせ</a>
+            <a class="footer__link" href="cases.html">導入事例</a>
+            <a class="footer__link" href="contact.html">問い合わせ</a>
+            <a class="footer__link" href="sentakun.html">せんたくんについて</a>
+          </nav>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <div class="footer__divider" role="presentation">
+          <img src="img/divider.png" alt="" width="1280" height="1" />
+        </div>
+        <div class="footer__credits">
+          <p class="text text--small footer__copyright">© 2026 Sakamoto. All rights reserved.</p>
+          <a class="link-underline text text--small footer__privacy" href="#">プライバシーポリシー</a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      (function () {
+        var toggle = document.getElementById("menu-toggle");
+        var drawer = document.getElementById("mobile-drawer");
+        if (!toggle || !drawer) return;
+
+        function setOpen(open) {
+          drawer.hidden = !open;
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+          document.body.classList.toggle("menu-open", open);
+        }
+
+        toggle.addEventListener("click", function () {
+          setOpen(drawer.hidden);
+        });
+
+        drawer.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            setOpen(false);
+          });
+        });
+
+        window.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && !drawer.hidden) setOpen(false);
+        });
+      })();
+    </script>
+  </body>
+</html>

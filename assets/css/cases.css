@@ -1,0 +1,296 @@
+/* 導入事例アーカイブ（カスタム投稿）— Desktop 10203:65051 / Mobile 10203:65050 */
+
+.page-cases {
+  --case-hero-title: 48px;
+}
+
+.case-main {
+  display: block;
+}
+
+/* アーカイブヒーロー（Blog Post Header / 1） */
+.case-hero .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+  max-width: var(--container-max);
+}
+
+.case-hero__header {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  width: 100%;
+  max-width: 768px;
+  align-self: flex-start;
+}
+
+.case-hero__top {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.case-hero__breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--fs-regular);
+  line-height: var(--lh-body);
+}
+
+.case-hero__breadcrumbs a {
+  text-decoration: none;
+}
+
+.case-hero__breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.case-hero__chev {
+  display: block;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.case-hero__title {
+  margin: 0;
+  font-size: var(--case-hero-title);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+}
+
+.case-hero__meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+}
+
+.case-hero__author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.case-hero__avatar {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--color-neutral-lightest);
+}
+
+.case-hero__avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.case-hero__author-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.case-hero__author-name {
+  margin: 0;
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: var(--lh-body);
+}
+
+.case-hero__meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
+}
+
+.case-hero__meta-sep {
+  font-size: var(--fs-medium);
+  line-height: 1;
+}
+
+.case-hero__share {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.case-hero__share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--color-bg);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.case-hero__share-btn img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.case-hero__media {
+  width: 100%;
+  aspect-ratio: 1280 / 600;
+  position: relative;
+  overflow: hidden;
+  background: var(--color-neutral-lightest);
+}
+
+.case-hero__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 事例一覧（Blog / 34） */
+.case-archive .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+  max-width: var(--container-max);
+}
+
+.case-archive__head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  max-width: 768px;
+  width: 100%;
+}
+
+.case-archive__head .tagline {
+  margin: 0;
+  width: 100%;
+}
+
+.case-archive__head .heading--2 {
+  margin: 0;
+}
+
+.case-archive__head .text--medium {
+  margin: 0;
+}
+
+.case-archive__head-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.case-archive__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  width: 100%;
+}
+
+/* Figma カード画像 405.33×270 */
+.case-archive .archive-card__img {
+  aspect-ratio: 405.33 / 270;
+}
+
+.case-archive__actions {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 1023px) {
+  /* 見出し = Heading 2 トークン（36px） */
+  .page-cases {
+    --case-hero-title: var(--fs-h2);
+  }
+
+  .case-hero .container {
+    gap: 48px;
+  }
+
+  .case-hero__header {
+    gap: 32px;
+    max-width: none;
+  }
+
+  .case-hero__author-name {
+    font-size: var(--fs-regular);
+  }
+
+  .case-hero__meta-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .case-hero__meta-sep {
+    font-size: var(--fs-regular);
+  }
+
+  .case-hero__share {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .case-hero__media {
+    aspect-ratio: 335 / 188;
+  }
+
+  .case-archive .container {
+    gap: 48px;
+  }
+
+  /* Section Title：タグライン〜見出しブロック 12px、見出し〜本文 20px */
+  .case-archive__head {
+    gap: 12px;
+    max-width: none;
+  }
+
+  .case-archive__head-text {
+    gap: 20px;
+  }
+
+  .case-archive__head .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .case-archive__head .text--medium {
+    font-size: var(--fs-regular);
+  }
+
+  .case-archive__grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .case-archive .archive-card__img {
+    aspect-ratio: 335 / 221;
+  }
+
+  .case-archive .archive-card .heading--5 {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+}

@@ -1,0 +1,429 @@
+/* Contact — Desktop 10203:65057 / Mobile 10203:65056 */
+
+.page-contact {
+  --contact-h1: 56px;
+}
+
+.contact-main {
+  display: block;
+}
+
+/* ページヒーロー */
+.contact-hero__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 768px;
+  color: var(--color-text);
+}
+
+.contact-hero__inner h1 {
+  margin: 0;
+  font-size: var(--contact-h1);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+}
+
+.contact-hero__inner .text--medium {
+  margin: 0;
+}
+
+/* 相談（中央ブロック） */
+.contact-consult__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  text-align: center;
+  max-width: 768px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-consult__head {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  width: 100%;
+}
+
+.contact-consult__head .tagline {
+  margin: 0;
+}
+
+.contact-consult__lead {
+  margin: 0;
+  font-size: var(--fs-h5);
+  font-weight: 700;
+  line-height: 1.4;
+  max-width: 768px;
+}
+
+/* フォームセクション（左：見出し＋フォーム / 右：画像） */
+.contact-form-section {
+  scroll-margin-top: 96px;
+}
+
+.contact-form-layout {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.contact-form-layout__left {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.contact-form-section__title {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.contact-form-section__title .tagline {
+  margin: 0;
+}
+
+.contact-form-section__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.contact-form-section__text .heading--2,
+.contact-form-section__text .text--medium {
+  margin: 0;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.contact-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.contact-field > .text {
+  margin: 0;
+}
+
+.contact-input,
+.contact-textarea {
+  width: 100%;
+  border: 1px solid var(--color-text);
+  background: var(--color-bg);
+  font: inherit;
+  font-size: var(--fs-regular);
+  line-height: var(--lh-body);
+  color: var(--color-text);
+  padding: 12px;
+  border-radius: 0;
+}
+
+.contact-input {
+  min-height: 48px;
+}
+
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.contact-textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+
+.contact-checkbox {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  padding-bottom: 16px;
+}
+
+.contact-checkbox input {
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  flex-shrink: 0;
+  border: 1px solid var(--color-text);
+  accent-color: var(--color-text);
+}
+
+.contact-checkbox label {
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
+  cursor: pointer;
+}
+
+.contact-form-media {
+  flex: 1 1 0;
+  min-width: 0;
+  aspect-ratio: 600 / 734;
+  position: relative;
+  overflow: hidden;
+  max-height: 734px;
+}
+
+.contact-form-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 直接お問い合わせ + マップ */
+.contact-direct__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  width: 100%;
+}
+
+.contact-direct__top {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.contact-direct__head {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-direct__head .tagline {
+  margin: 0;
+}
+
+.contact-direct__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-direct__text .heading--2,
+.contact-direct__text .text--medium {
+  margin: 0;
+}
+
+.contact-direct__info {
+  flex: 0 0 auto;
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-top: 8px;
+}
+
+.contact-direct__row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.contact-direct__icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin-top: 2px;
+}
+
+.contact-direct__icon img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.contact-direct__body {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-direct__body .text--semibold {
+  margin: 0;
+  font-size: var(--fs-h6);
+  line-height: var(--lh-h6);
+}
+
+.contact-direct__body a {
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+}
+
+.contact-direct__map {
+  width: 100%;
+  aspect-ratio: 1280 / 720;
+  position: relative;
+  overflow: hidden;
+  background: var(--color-neutral-lightest);
+}
+
+.contact-direct__map img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 最終CTA（タイトル差し替え用） */
+.contact-page-cta .cta__content {
+  max-width: 768px;
+}
+
+@media (max-width: 1023px) {
+  .page-contact {
+    --contact-h1: 40px;
+  }
+
+  .contact-form-section {
+    scroll-margin-top: 72px;
+  }
+
+  /* ヒーダー：見出しとリードの間 20px、リードは 16px */
+  .contact-hero__inner {
+    gap: 20px;
+  }
+
+  .contact-hero__inner .text--medium {
+    font-size: var(--fs-regular);
+  }
+
+  /* 相談ブロック：タグライン〜リード 12px、全体 24px */
+  .contact-consult__inner {
+    gap: 24px;
+  }
+
+  .contact-consult__head {
+    gap: 12px;
+  }
+
+  .contact-consult__lead {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .contact-consult .actions {
+    gap: 24px;
+  }
+
+  /* フォーム：見出しブロックの密度、見出しとフォームの間 24px */
+  .contact-form-layout {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .contact-form-layout__left {
+    gap: 24px;
+  }
+
+  .contact-form-section__title {
+    gap: 12px;
+  }
+
+  .contact-form-section__text {
+    gap: 20px;
+  }
+
+  .contact-form-section__text .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .contact-form-section__text .text--medium {
+    font-size: var(--fs-regular);
+  }
+
+  .contact-form-media {
+    aspect-ratio: auto;
+    height: 335px;
+    max-height: none;
+    width: 100%;
+  }
+
+  /* 直接連絡：見出し内 20px、マップ 335:400 */
+  .contact-direct__head {
+    gap: 16px;
+  }
+
+  .contact-direct__text {
+    gap: 20px;
+  }
+
+  .contact-direct__text .heading--2 {
+    font-size: var(--fs-h2);
+  }
+
+  .contact-direct__text .text--medium {
+    font-size: var(--fs-regular);
+  }
+
+  .contact-direct__top {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .contact-direct__info {
+    max-width: none;
+    padding-top: 0;
+  }
+
+  .contact-direct__body .text--semibold {
+    font-size: 18px;
+  }
+
+  .contact-direct__inner {
+    gap: 48px;
+  }
+
+  .contact-direct__map {
+    aspect-ratio: 335 / 400;
+  }
+
+  /* ページ下部 CTA：見出し〜本文 20px、本文〜ボタン 24px */
+  .contact-page-cta .cta__content {
+    gap: 0;
+  }
+
+  .contact-page-cta .cta__content .heading--2 {
+    font-size: var(--fs-h2);
+    margin: 0 0 20px;
+  }
+
+  .contact-page-cta .cta__content .text--medium {
+    font-size: var(--fs-regular);
+    margin: 0 0 24px;
+  }
+
+  .contact-page-cta .cta__content .actions {
+    margin: 0;
+  }
+
+  .contact-page-cta .cta {
+    gap: 48px;
+  }
+}
