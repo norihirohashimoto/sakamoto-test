@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Room Guide — Hida Takayama</title>
+<meta name="description" content="In-room digital guide for guests. What to do, eat, and see around the inn in Hida Takayama." />
+<style>
+  :root{
+    --bg:#f7f3ec;        /* warm paper */
+    --card:#ffffff;
+    --ink:#2c2620;       /* dark sumi */
+    --muted:#8a7f72;
+    --line:#e7ded1;
+    --accent:#7a5c3e;    /* hida wood brown */
+    --accent-soft:#efe5d6;
+    --gold:#b08948;
+    --radius:16px;
+    --maxw:560px;        /* phone-first */
+    font-size:16px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Segoe UI",sans-serif;
+    line-height:1.65;
+    padding-bottom:64px;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;}
+
+  /* language bar */
+  .langbar{
+    position:sticky;top:0;z-index:20;
+    display:flex;gap:6px;justify-content:center;
+    background:rgba(247,243,236,.92);backdrop-filter:blur(8px);
+    padding:10px;border-bottom:1px solid var(--line);
+  }
+  .langbar button{
+    border:1px solid var(--line);background:var(--card);color:var(--muted);
+    font-size:.82rem;font-weight:600;padding:7px 14px;border-radius:999px;cursor:pointer;
+    transition:.15s;
+  }
+  .langbar button.active{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+  /* hero */
+  .hero{
+    position:relative;padding:40px 22px 30px;text-align:center;
+    background:linear-gradient(160deg,#8a6a47 0%,#6f5236 60%,#5a4129 100%);
+    color:#fff;
+  }
+  .hero .kicker{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;opacity:.85;margin:0 0 10px;}
+  .hero h1{font-size:1.5rem;margin:0 0 6px;font-weight:700;line-height:1.35;}
+  .hero p{margin:8px 0 0;font-size:.95rem;opacity:.92;}
+  .hero .innname{font-size:1.02rem;font-weight:600;margin-top:14px;opacity:.95;}
+
+  /* quick info chips */
+  .quick{
+    display:flex;gap:10px;overflow-x:auto;padding:16px 16px 4px;
+    scrollbar-width:none;
+  }
+  .quick::-webkit-scrollbar{display:none;}
+  .chip{
+    flex:0 0 auto;background:var(--card);border:1px solid var(--line);
+    border-radius:12px;padding:10px 14px;min-width:120px;text-align:center;
+  }
+  .chip .label{font-size:.68rem;color:var(--muted);letter-spacing:.04em;}
+  .chip .val{font-size:.92rem;font-weight:700;margin-top:2px;}
+
+  /* sections */
+  section{padding:22px 16px 6px;}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin:0 4px 14px;}
+  .sec-head h2{font-size:1.15rem;margin:0;}
+  .sec-head .sub{font-size:.78rem;color:var(--muted);}
+
+  /* feature card (the hero spot = woodworker) */
+  .feature{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 6px 20px rgba(80,60,40,.06);margin-bottom:16px;
+  }
+  .feature .photo{
+    height:190px;display:flex;align-items:center;justify-content:center;
+    background:
+      radial-gradient(circle at 30% 30%, rgba(255,255,255,.25), transparent 60%),
+      linear-gradient(135deg,#9c7a52,#6b4f33);
+    color:#fff;font-size:.8rem;letter-spacing:.05em;position:relative;
+  }
+  .feature .photo .ph-note{position:absolute;bottom:8px;right:10px;font-size:.62rem;opacity:.7;}
+  .badge{
+    position:absolute;top:12px;left:12px;background:var(--gold);color:#fff;
+    font-size:.66rem;font-weight:700;letter-spacing:.08em;padding:5px 10px;border-radius:999px;
+  }
+  .feature .body{padding:16px 16px 18px;}
+  .feature h3{margin:0 0 4px;font-size:1.12rem;}
+  .feature .meta{font-size:.78rem;color:var(--muted);margin:0 0 10px;}
+  .feature p{margin:0 0 14px;font-size:.92rem;}
+
+  /* list cards */
+  .card{
+    display:flex;gap:12px;background:var(--card);border:1px solid var(--line);
+    border-radius:14px;padding:12px;margin-bottom:12px;align-items:center;
+  }
+  .card .thumb{
+    flex:0 0 70px;height:70px;border-radius:10px;
+    display:flex;align-items:center;justify-content:center;font-size:1.6rem;
+    background:var(--accent-soft);
+  }
+  .card .c-body{flex:1;min-width:0;}
+  .card h3{margin:0 0 2px;font-size:1rem;}
+  .card .meta{font-size:.74rem;color:var(--muted);margin:0 0 6px;}
+  .card p{margin:0;font-size:.84rem;color:#5d544a;}
+  .sample-tag{
+    display:inline-block;font-size:.62rem;font-weight:700;color:var(--gold);
+    border:1px solid var(--gold);border-radius:6px;padding:1px 6px;margin-left:6px;vertical-align:middle;
+  }
+
+  /* buttons */
+  .btns{display:flex;gap:10px;flex-wrap:wrap;}
+  .btn{
+    flex:1;text-align:center;text-decoration:none;font-size:.86rem;font-weight:700;
+    padding:11px 12px;border-radius:10px;border:1px solid var(--accent);
+    color:var(--accent);background:#fff;min-width:130px;
+  }
+  .btn.primary{background:var(--accent);color:#fff;}
+
+  /* concierge / ask */
+  .concierge{
+    margin:8px 16px 0;background:var(--accent-soft);border-radius:var(--radius);
+    padding:18px 16px;text-align:center;
+  }
+  .concierge h2{margin:0 0 6px;font-size:1.05rem;}
+  .concierge p{margin:0 0 12px;font-size:.86rem;color:#5d544a;}
+
+  footer{
+    text-align:center;padding:26px 16px 10px;color:var(--muted);font-size:.72rem;
+  }
+  footer .credit{margin-top:8px;font-size:.68rem;opacity:.8;}
+  [data-i18n]{}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="langbar" role="group" aria-label="Language">
+    <button data-lang="en" class="active">English</button>
+    <button data-lang="ja">日本語</button>
+    <button data-lang="zh">繁體中文</button>
+  </div>
+
+  <header class="hero">
+    <p class="kicker" data-i18n="hero.kicker">Hida Takayama</p>
+    <h1 data-i18n="hero.title">Welcome — your guide to the area</h1>
+    <p data-i18n="hero.lead">Real places loved by locals, a short walk or ride from your room.</p>
+    <p class="innname" data-i18n="hero.inn">◯◯旅館 / ◯◯ Inn</p>
+  </header>
+
+  <div class="quick" aria-label="Stay info">
+    <div class="chip"><div class="label" data-i18n="quick.wifi">Wi-Fi</div><div class="val">guest-2026</div></div>
+    <div class="chip"><div class="label" data-i18n="quick.checkout">Check-out</div><div class="val">10:00</div></div>
+    <div class="chip"><div class="label" data-i18n="quick.breakfast">Breakfast</div><div class="val">7:30–9:00</div></div>
+    <div class="chip"><div class="label" data-i18n="quick.frontdesk">Front desk</div><div class="val">7:00–22:00</div></div>
+  </div>
+
+  <!-- FEATURED: the woodworker (first content node) -->
+  <section>
+    <div class="sec-head">
+      <h2 data-i18n="feat.head">Featured nearby</h2>
+      <span class="sub" data-i18n="feat.sub">Picked by your hosts</span>
+    </div>
+
+    <article class="feature">
+      <div class="photo">
+        <span class="badge" data-i18n="feat.badge">HOST'S PICK</span>
+        <span data-i18n="feat.photoalt">Hida woodworking workshop</span>
+        <span class="ph-note">[ photo to be replaced ]</span>
+      </div>
+      <div class="body">
+        <h3 data-i18n="feat.name">◯◯ Woodworking Studio</h3>
+        <p class="meta" data-i18n="feat.meta">🚶 12 min walk · Workshop &amp; shop · English-friendly</p>
+        <p data-i18n="feat.desc">A family workshop carrying on 1,300 years of Hida woodcraft. Watch a maker at work, try carving a small piece yourself, and bring home something that holds the memory of this valley.</p>
+        <div class="btns">
+          <a class="btn primary" href="#" data-i18n="feat.reserve">Reserve a workshop visit</a>
+          <a class="btn" href="https://maps.google.com/?q=Hida+Takayama+woodworking" target="_blank" rel="noopener" data-i18n="btn.map">Open in Maps</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- AROUND: placeholders for future nodes (sake, food, market) -->
+  <section>
+    <div class="sec-head">
+      <h2 data-i18n="around.head">Around the inn</h2>
+      <span class="sub" data-i18n="around.sub">Eat · Drink · See</span>
+    </div>
+
+    <div class="card">
+      <div class="thumb">🍶</div>
+      <div class="c-body">
+        <h3>Sake Brewery <span class="sample-tag" data-i18n="tag.sample">SAMPLE</span></h3>
+        <p class="meta" data-i18n="card.sake.meta">🚶 8 min walk · Tasting available</p>
+        <p data-i18n="card.sake.desc">Tour a centuries-old brewery and taste Hida sake brewed with mountain snowmelt.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="thumb">🥩</div>
+      <div class="c-body">
+        <h3>Hida Beef Restaurant <span class="sample-tag" data-i18n="tag.sample">SAMPLE</span></h3>
+        <p class="meta" data-i18n="card.beef.meta">🚶 5 min walk · Reservation recommended</p>
+        <p data-i18n="card.beef.desc">Local Hida beef, grilled simply so the marbling speaks for itself.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="thumb">🏮</div>
+      <div class="c-body">
+        <h3>Morning Market <span class="sample-tag" data-i18n="tag.sample">SAMPLE</span></h3>
+        <p class="meta" data-i18n="card.market.meta">🚶 10 min walk · Best 7:00–11:00</p>
+        <p data-i18n="card.market.desc">Riverside stalls with pickles, crafts, and a coffee to start the day.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="concierge">
+    <h2 data-i18n="concierge.head">Need a hand?</h2>
+    <p data-i18n="concierge.lead">We can call ahead, book a workshop, or arrange a taxi for you.</p>
+    <div class="btns">
+      <a class="btn primary" href="#" data-i18n="concierge.line">Message the front desk</a>
+    </div>
+  </div>
+
+  <footer>
+    <div data-i18n="footer.note">This guide is updated by your hosts. Found something out of date? Please let us know.</div>
+    <div class="credit">Digital room guide · prototype</div>
+  </footer>
+
+</div>
+
+<script>
+  const I18N = {
+    en: {
+      "hero.kicker":"Hida Takayama",
+      "hero.title":"Welcome — your guide to the area",
+      "hero.lead":"Real places loved by locals, a short walk or ride from your room.",
+      "hero.inn":"◯◯ Inn",
+      "quick.wifi":"Wi-Fi","quick.checkout":"Check-out","quick.breakfast":"Breakfast","quick.frontdesk":"Front desk",
+      "feat.head":"Featured nearby","feat.sub":"Picked by your hosts",
+      "feat.badge":"HOST'S PICK","feat.photoalt":"Hida woodworking workshop",
+      "feat.name":"◯◯ Woodworking Studio",
+      "feat.meta":"🚶 12 min walk · Workshop & shop · English-friendly",
+      "feat.desc":"A family workshop carrying on 1,300 years of Hida woodcraft. Watch a maker at work, try carving a small piece yourself, and bring home something that holds the memory of this valley.",
+      "feat.reserve":"Reserve a workshop visit","btn.map":"Open in Maps",
+      "around.head":"Around the inn","around.sub":"Eat · Drink · See",
+      "tag.sample":"SAMPLE",
+      "card.sake.meta":"🚶 8 min walk · Tasting available",
+      "card.sake.desc":"Tour a centuries-old brewery and taste Hida sake brewed with mountain snowmelt.",
+      "card.beef.meta":"🚶 5 min walk · Reservation recommended",
+      "card.beef.desc":"Local Hida beef, grilled simply so the marbling speaks for itself.",
+      "card.market.meta":"🚶 10 min walk · Best 7:00–11:00",
+      "card.market.desc":"Riverside stalls with pickles, crafts, and a coffee to start the day.",
+      "concierge.head":"Need a hand?",
+      "concierge.lead":"We can call ahead, book a workshop, or arrange a taxi for you.",
+      "concierge.line":"Message the front desk",
+      "footer.note":"This guide is updated by your hosts. Found something out of date? Please let us know."
+    },
+    ja: {
+      "hero.kicker":"飛騨高山",
+      "hero.title":"ようこそ — 周辺のご案内",
+      "hero.lead":"お部屋から歩いてすぐ、地元に愛される本物の場所へ。",
+      "hero.inn":"◯◯旅館",
+      "quick.wifi":"Wi-Fi","quick.checkout":"チェックアウト","quick.breakfast":"朝食","quick.frontdesk":"フロント",
+      "feat.head":"おすすめ","feat.sub":"宿からの一押し",
+      "feat.badge":"宿の一押し","feat.photoalt":"飛騨の木工房",
+      "feat.name":"◯◯木工房",
+      "feat.meta":"🚶 徒歩12分 · 工房＆ショップ · 英語対応",
+      "feat.desc":"1,300年続く飛騨の木工を受け継ぐ家族の工房。職人の手仕事を間近で見て、小さな作品づくりを体験し、この谷の記憶を持ち帰れます。",
+      "feat.reserve":"工房見学を予約","btn.map":"地図で開く",
+      "around.head":"宿の周辺","around.sub":"食べる · 飲む · 見る",
+      "tag.sample":"見本",
+      "card.sake.meta":"🚶 徒歩8分 · 試飲あり",
+      "card.sake.desc":"数百年続く酒蔵を見学し、山の雪解け水で醸す飛騨の酒を味わう。",
+      "card.beef.meta":"🚶 徒歩5分 · 要予約",
+      "card.beef.desc":"飛騨牛をシンプルに焼き上げ、霜降りの旨みをそのままに。",
+      "card.market.meta":"🚶 徒歩10分 · 7:00–11:00が狙い目",
+      "card.market.desc":"川沿いの朝市。漬物や工芸品、一杯のコーヒーで一日を始めて。",
+      "concierge.head":"お手伝いします",
+      "concierge.lead":"事前のお電話、工房の予約、タクシーの手配など承ります。",
+      "concierge.line":"フロントに連絡する",
+      "footer.note":"このガイドは宿が更新しています。情報が古いときはお知らせください。"
+    },
+    zh: {
+      "hero.kicker":"飛驒高山",
+      "hero.title":"歡迎 — 周邊導覽",
+      "hero.lead":"從房間步行即達，在地人喜愛的真實好去處。",
+      "hero.inn":"◯◯旅館",
+      "quick.wifi":"Wi-Fi","quick.checkout":"退房","quick.breakfast":"早餐","quick.frontdesk":"櫃台",
+      "feat.head":"精選推薦","feat.sub":"主人私心推薦",
+      "feat.badge":"主人推薦","feat.photoalt":"飛驒木工工房",
+      "feat.name":"◯◯木工工房",
+      "feat.meta":"🚶 步行12分 · 工房兼商店 · 可用英語",
+      "feat.desc":"傳承1,300年飛驒木工的家族工房。近距離欣賞職人手藝，親手雕刻小作品，帶回屬於這座山谷的記憶。",
+      "feat.reserve":"預約工房參觀","btn.map":"在地圖開啟",
+      "around.head":"旅館周邊","around.sub":"美食 · 美酒 · 景點",
+      "tag.sample":"範例",
+      "card.sake.meta":"🚶 步行8分 · 可試飲",
+      "card.sake.desc":"參觀百年酒窖，品嚐以山間雪水釀造的飛驒清酒。",
+      "card.beef.meta":"🚶 步行5分 · 建議預約",
+      "card.beef.desc":"在地飛驒牛，簡單炙烤，凸顯油花本身的鮮美。",
+      "card.market.meta":"🚶 步行10分 · 7:00–11:00最佳",
+      "card.market.desc":"河畔早市，醃漬物、工藝品，再來杯咖啡開啟一天。",
+      "concierge.head":"需要協助嗎？",
+      "concierge.lead":"我們可代為來電、預約工房或安排計程車。",
+      "concierge.line":"聯絡櫃台",
+      "footer.note":"本導覽由旅館更新。若資訊有誤，敬請告知。"
+    }
+  };
+
+  function setLang(lang){
+    const dict = I18N[lang] || I18N.en;
+    document.documentElement.lang = lang === "zh" ? "zh-Hant" : lang;
+    document.querySelectorAll("[data-i18n]").forEach(el=>{
+      const key = el.getAttribute("data-i18n");
+      if(dict[key] != null) el.textContent = dict[key];
+    });
+    document.querySelectorAll(".langbar button").forEach(b=>{
+      b.classList.toggle("active", b.dataset.lang === lang);
+    });
+    try{ localStorage.setItem("guideLang", lang); }catch(e){}
+  }
+
+  document.querySelectorAll(".langbar button").forEach(b=>{
+    b.addEventListener("click", ()=> setLang(b.dataset.lang));
+  });
+
+  // default: saved choice -> browser language -> English
+  let initial = "en";
+  try{ initial = localStorage.getItem("guideLang") || ""; }catch(e){}
+  if(!initial){
+    const nav = (navigator.language || "en").toLowerCase();
+    if(nav.startsWith("ja")) initial = "ja";
+    else if(nav.startsWith("zh")) initial = "zh";
+    else initial = "en";
+  }
+  setLang(initial);
+</script>
+</body>
+</html>
