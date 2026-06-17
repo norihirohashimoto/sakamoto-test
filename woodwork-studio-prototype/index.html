@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>◯◯木工房 ｜ 飛騨高山の別注家具とショールーム</title>
+<meta name="description" content="飛騨高山の木工房。あなたの暮らしに合わせた別注・オーダー家具をお作りします。ショールームで実際に座って、触れて、お選びいただけます。" />
+<style>
+  :root{
+    --bg:#faf7f1;
+    --paper:#ffffff;
+    --ink:#2a241d;
+    --muted:#8c8073;
+    --line:#e8dfd1;
+    --wood:#6f5236;
+    --wood-deep:#4e3a25;
+    --wood-soft:#efe6d6;
+    --gold:#a9824a;
+    --maxw:1020px;
+    font-size:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+    line-height:1.85;
+  }
+  .sans{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px;}
+  img{max-width:100%;display:block;}
+  a{color:inherit;}
+
+  /* header */
+  .site-h{
+    position:sticky;top:0;z-index:30;background:rgba(250,247,241,.9);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .site-h .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;}
+  .brand{font-weight:700;letter-spacing:.06em;font-size:1.05rem;}
+  .site-h nav{display:flex;gap:22px;font-size:.84rem;}
+  .site-h nav a{text-decoration:none;color:var(--muted);}
+  .site-h nav a:hover{color:var(--ink);}
+  .cta-mini{
+    background:var(--wood);color:#fff !important;text-decoration:none;
+    font-size:.8rem;padding:8px 16px;border-radius:999px;font-weight:700;
+  }
+  @media(max-width:720px){ .site-h nav{display:none;} }
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;text-align:center;
+    min-height:74vh;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,rgba(40,28,16,.35),rgba(40,28,16,.55)),
+      linear-gradient(135deg,#8a6a47,#5a4129);
+  }
+  .hero .inner{padding:60px 22px;max-width:760px;}
+  .hero .kicker{font-size:.82rem;letter-spacing:.32em;opacity:.9;margin:0 0 18px;}
+  .hero h1{font-size:2.3rem;line-height:1.5;margin:0 0 18px;font-weight:700;}
+  .hero p{font-size:1.02rem;opacity:.95;margin:0 0 30px;}
+  .ph-tag{
+    position:absolute;bottom:10px;right:14px;font-size:.66rem;opacity:.6;
+    font-family:sans-serif;letter-spacing:.05em;
+  }
+  .btn{
+    display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;
+    padding:14px 30px;font-size:.95rem;transition:.15s;
+  }
+  .btn-primary{background:#fff;color:var(--wood-deep);}
+  .btn-primary:hover{transform:translateY(-1px);}
+  .btn-line{border:1px solid rgba(255,255,255,.7);color:#fff;margin-left:10px;}
+
+  /* sections */
+  section{padding:78px 0;}
+  .eyebrow{font-family:sans-serif;font-size:.74rem;letter-spacing:.24em;color:var(--gold);text-align:center;margin:0 0 12px;}
+  h2.title{font-size:1.7rem;text-align:center;margin:0 0 14px;font-weight:700;}
+  .lead{max-width:680px;margin:0 auto;text-align:center;color:#5b5247;font-size:1rem;}
+
+  /* story split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;}
+  .split .ph{
+    aspect-ratio:4/3;border-radius:14px;color:#fff;
+    background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.2),transparent 60%),
+      linear-gradient(135deg,#9c7a52,#5f4630);
+    display:flex;align-items:center;justify-content:center;position:relative;
+    font-family:sans-serif;font-size:.8rem;letter-spacing:.06em;
+  }
+  .split h3{font-size:1.25rem;margin:0 0 14px;}
+  @media(max-width:720px){ .split{grid-template-columns:1fr;gap:24px;} }
+
+  /* process */
+  .process{background:var(--wood-soft);}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px;}
+  .step{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px 18px;text-align:center;}
+  .step .n{font-family:sans-serif;font-weight:700;color:var(--gold);font-size:.9rem;letter-spacing:.1em;}
+  .step h4{margin:10px 0 8px;font-size:1.05rem;}
+  .step p{margin:0;font-size:.84rem;color:#6a6055;}
+  @media(max-width:720px){ .steps{grid-template-columns:1fr 1fr;} }
+
+  /* gallery */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;}
+  .grid .ph{
+    aspect-ratio:1/1;border-radius:12px;color:#fff;position:relative;
+    background:linear-gradient(135deg,#8f6f4a,#5f4630);
+    display:flex;align-items:flex-end;padding:14px;font-family:sans-serif;font-size:.8rem;
+  }
+  @media(max-width:720px){ .grid{grid-template-columns:1fr 1fr;} }
+
+  /* showroom highlight */
+  .showroom{background:var(--wood-deep);color:#f4ece0;}
+  .showroom .split .ph{background:linear-gradient(135deg,#b08e63,#6f5236);}
+  .showroom h2.title,.showroom .eyebrow{color:#f4ece0;}
+  .showroom .eyebrow{color:#e3c391;}
+  .info{font-family:sans-serif;font-size:.92rem;margin:18px 0 0;}
+  .info div{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12);}
+  .info .k{flex:0 0 96px;color:#cdbfa9;}
+
+  /* goods */
+  .goods .note{text-align:center;font-size:.82rem;color:var(--muted);margin-top:18px;font-family:sans-serif;}
+
+  /* contact */
+  .contact{background:var(--wood-soft);text-align:center;}
+  .contact .btns{margin-top:26px;}
+  .contact .btn-primary{background:var(--wood);color:#fff;}
+  .contact .small{font-family:sans-serif;font-size:.8rem;color:var(--muted);margin-top:18px;}
+
+  footer{background:var(--ink);color:#c9bfb1;font-family:sans-serif;font-size:.8rem;text-align:center;padding:30px 22px;}
+  .placeholder-banner{
+    background:#fff5e0;border-bottom:1px solid #f0deb0;color:#7a5c1e;
+    font-family:sans-serif;font-size:.78rem;text-align:center;padding:8px 14px;
+  }
+</style>
+</head>
+<body>
+
+<div class="placeholder-banner">これは試作（プロトタイプ）です。社名・写真・文章・連絡先はすべて仮で、商談時に実物へ差し替えます。</div>
+
+<header class="site-h">
+  <div class="wrap">
+    <span class="brand">◯◯木工房</span>
+    <nav>
+      <a href="#story">つくり手</a>
+      <a href="#custom">別注家具</a>
+      <a href="#works">作品</a>
+      <a href="#showroom">ショールーム</a>
+    </nav>
+    <a class="cta-mini" href="#contact">別注の相談</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="inner">
+    <p class="kicker">飛騨高山 ・ 木の家具</p>
+    <h1>あなたの暮らしに、<br>一生ものの一脚を。</h1>
+    <p>飛騨の木と、受け継がれた手仕事で。<br>既製にはない、あなたのための別注家具をお作りします。</p>
+    <a class="btn btn-primary" href="#contact">別注の相談をする</a>
+    <a class="btn btn-line" href="#showroom">ショールームを見る</a>
+  </div>
+  <span class="ph-tag">[ ヒーロー写真に差し替え ]</span>
+</section>
+
+<!-- story -->
+<section id="story">
+  <div class="wrap">
+    <p class="eyebrow sans">OUR CRAFT</p>
+    <h2 class="title">飛騨の木を、知り尽くした手で。</h2>
+    <p class="lead">1,300年続く飛騨の木工。その土地に根ざした職人が、一本一本ちがう木の性質を読み、暮らしに長く寄り添う家具に仕立てます。</p>
+    <div class="split" style="margin-top:44px;">
+      <div class="ph">[ 職人・工房の写真 ]</div>
+      <div>
+        <h3>「直す前提で、長く使う」家具を。</h3>
+        <p class="sans" style="font-size:.95rem;">量産品ではなく、使う人と暮らしに合わせて設計し、組み上げます。傷んでも修理して使い続けられる。世代を越えて受け継げる——それが飛騨の家具です。</p>
+        <p class="sans" style="font-size:.95rem;">「こんな場所に、こんな家具がほしい」。その一言から、私たちの仕事は始まります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- custom / process -->
+<section id="custom" class="process">
+  <div class="wrap">
+    <p class="eyebrow sans">MADE TO ORDER</p>
+    <h2 class="title">別注・オーダー家具</h2>
+    <p class="lead">サイズも、木の種類も、用途も。お部屋とご要望に合わせて、世界に一つの家具をお作りします。まずはご相談から。</p>
+    <div class="steps">
+      <div class="step"><div class="n sans">STEP 01</div><h4>ご相談</h4><p class="sans">ご要望・空間・ご予算をお聞きします。</p></div>
+      <div class="step"><div class="n sans">STEP 02</div><h4>設計・お見積</h4><p class="sans">図面と木のご提案、お見積をお出しします。</p></div>
+      <div class="step"><div class="n sans">STEP 03</div><h4>製作</h4><p class="sans">職人が一点ずつ手で作り上げます。</p></div>
+      <div class="step"><div class="n sans">STEP 04</div><h4>お届け・お直し</h4><p class="sans">設置までご対応。末永く修理も承ります。</p></div>
+    </div>
+    <p style="text-align:center;margin-top:34px;">
+      <a class="btn" style="background:var(--wood);color:#fff;" href="#contact">別注の相談をする</a>
+    </p>
+  </div>
+</section>
+
+<!-- works -->
+<section id="works">
+  <div class="wrap">
+    <p class="eyebrow sans">WORKS</p>
+    <h2 class="title">これまでの仕事</h2>
+    <p class="lead">ダイニングテーブル、椅子、棚、店舗什器まで。お客様の暮らしと空間に合わせて作ってきた一例です。</p>
+    <div class="grid">
+      <div class="ph">[ 作品写真 1 ]</div>
+      <div class="ph">[ 作品写真 2 ]</div>
+      <div class="ph">[ 作品写真 3 ]</div>
+      <div class="ph">[ 作品写真 4 ]</div>
+      <div class="ph">[ 作品写真 5 ]</div>
+      <div class="ph">[ 作品写真 6 ]</div>
+    </div>
+  </div>
+</section>
+
+<!-- showroom (the conversion engine) -->
+<section id="showroom" class="showroom">
+  <div class="wrap">
+    <p class="eyebrow sans">SHOWROOM</p>
+    <h2 class="title">座って、触れて、選ぶ。</h2>
+    <div class="split" style="margin-top:40px;">
+      <div class="ph">[ ショールームの写真 ]</div>
+      <div>
+        <p class="sans" style="font-size:.96rem;">写真だけでは伝わらない、木の手ざわりと座り心地。実際に触れていただくのが一番の近道です。飛騨高山にお越しの際は、ぜひお立ち寄りください。別注のご相談も、その場で承れます。</p>
+        <div class="info">
+          <div><span class="k">所在地</span><span>岐阜県高山市 ◯◯町 0-0-0</span></div>
+          <div><span class="k">営業時間</span><span>10:00 – 17:00</span></div>
+          <div><span class="k">定休日</span><span>水曜日</span></div>
+          <div><span class="k">アクセス</span><span>JR高山駅から ◯分</span></div>
+        </div>
+        <p style="margin-top:24px;">
+          <a class="btn btn-primary" style="background:#fff;color:var(--wood-deep);" href="https://maps.google.com/?q=高山市" target="_blank" rel="noopener">地図で見る</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- goods (secondary, shippable) -->
+<section id="goods" class="goods">
+  <div class="wrap">
+    <p class="eyebrow sans">SMALL GOODS</p>
+    <h2 class="title">暮らしに添える、小さな木の道具</h2>
+    <p class="lead">箸、カトラリー、酒器など。ご自宅用にも、贈り物にも。全国へお届けできます。</p>
+    <div class="grid">
+      <div class="ph">[ 小物写真 1 ]</div>
+      <div class="ph">[ 小物写真 2 ]</div>
+      <div class="ph">[ 小物写真 3 ]</div>
+    </div>
+    <p class="note">※ 小物は軽量のため全国・海外発送に対応しやすく、酒器などは土産・ギフト需要にも向きます。</p>
+  </div>
+</section>
+
+<!-- contact -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="eyebrow sans">CONTACT</p>
+    <h2 class="title">別注のご相談・お問い合わせ</h2>
+    <p class="lead">「こんな家具がほしい」を、まずはお聞かせください。図面もご予算も、ご相談から一緒に決めていきます。</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="#">問い合わせフォーム</a>
+      <a class="btn" style="background:#06C755;color:#fff;" href="#">LINEで相談</a>
+    </div>
+    <p class="small">お電話：0577-00-0000（10:00–17:00 / 水曜定休）</p>
+  </div>
+</section>
+
+<footer>
+  ◯◯木工房 ｜ 岐阜県高山市◯◯町0-0-0 ｜ © ◯◯木工房
+</footer>
+
+</body>
+</html>
