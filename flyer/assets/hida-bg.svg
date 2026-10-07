@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice">
+  <!-- 飛騨の山並み・木々・古い町並みのシルエット（ぼかして背景に使用） -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f3ec"/>
+      <stop offset="1" stop-color="#e9eef0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#sky)"/>
+  <!-- 遠くの山 -->
+  <path d="M0 210 L80 170 L150 190 L240 140 L330 180 L420 150 L520 175 L610 130 L700 165 L800 145 L800 400 L0 400 Z" fill="#d7e2e6"/>
+  <path d="M0 245 L110 205 L200 230 L300 195 L400 228 L500 200 L600 225 L700 196 L800 220 L800 400 L0 400 Z" fill="#c9d8d2"/>
+  <!-- 木々 -->
+  <g fill="#b7cbbd">
+    <ellipse cx="40" cy="262" rx="42" ry="34"/>
+    <ellipse cx="110" cy="250" rx="38" ry="40"/>
+    <ellipse cx="690" cy="255" rx="46" ry="38"/>
+    <ellipse cx="760" cy="248" rx="40" ry="44"/>
+    <ellipse cx="620" cy="266" rx="30" ry="26"/>
+  </g>
+  <!-- 町家の屋根並み -->
+  <g fill="#c4b8a6">
+    <path d="M150 300 L200 270 L250 300 Z"/>
+    <rect x="158" y="300" width="84" height="100"/>
+    <path d="M240 296 L305 262 L370 296 Z"/>
+    <rect x="250" y="296" width="110" height="104"/>
+    <path d="M360 302 L410 276 L460 302 Z"/>
+    <rect x="368" y="302" width="84" height="98"/>
+    <path d="M450 292 L520 258 L590 292 Z"/>
+    <rect x="460" y="292" width="120" height="108"/>
+  </g>
+  <g fill="#b1a490">
+    <rect x="140" y="296" width="120" height="6"/>
+    <rect x="232" y="292" width="146" height="6"/>
+    <rect x="352" y="298" width="116" height="6"/>
+    <rect x="442" y="288" width="156" height="6"/>
+  </g>
+  <!-- 格子 -->
+  <g stroke="#a89a85" stroke-width="3" opacity=".7">
+    <path d="M170 318 V400 M182 318 V400 M194 318 V400 M206 318 V400 M218 318 V400 M230 318 V400"/>
+    <path d="M266 314 V400 M280 314 V400 M294 314 V400 M308 314 V400 M322 314 V400 M336 314 V400"/>
+    <path d="M476 310 V400 M490 310 V400 M504 310 V400 M518 310 V400 M532 310 V400 M546 310 V400 M560 310 V400"/>
+  </g>
+  <rect x="0" y="380" width="800" height="20" fill="#d9d1c3"/>
+</svg>
